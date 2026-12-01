@@ -6,37 +6,161 @@
 <title>nekrofeed</title>
 <meta name="description" content="Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.">
 <link rel="alternate" type="application/rss+xml" title="nekrofeed" href="feed.xml">
-<style>
-body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
-a { color: inherit; }
-.meta { color: #666; font-size: 0.9em; }
-.item { border-bottom: 1px solid #ddd; padding: 0.75rem 0; }
-.item h2 { font-size: 1rem; margin: 0 0 0.25rem; }
-.item .desc { margin: 0.25rem 0; }
-.error { color: #a00; }
+  <style>
+:root {
+  --bg: #070605;
+  --stone: #100d0b;
+  --stone-2: #1b1512;
+  --line: #33291f;
+  --bone: #d9d1c5;
+  --bone-dim: #b9ab98;
+  --blood: #8e1f1f;
+  --blood-hover: #b03030;
+  --blood-glow: rgba(142, 31, 31, 0.28);
+  --gothic: "UnifrakturMaguntia", "Pirata One", Georgia, serif;
+  --serif: "IM FELL English", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --caps: "Cinzel", "IM FELL English", Georgia, serif;
+}
+* { box-sizing: border-box; }
+
+/* Self-hosted fonts, no remote host. Subset Latin core, see docs/fonts/NOTICE.md. */
+@font-face {
+  font-family: "IM FELL English";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/im-fell.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IM FELL English";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/im-fell-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("fonts/cinzel.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "UnifrakturMaguntia";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/unifrakturmaguntia.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Pirata One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/pirata-one.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+html { background: var(--bg); }
+body {
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(51, 41, 31, 0.22), transparent 55%),
+    linear-gradient(180deg, #0a0806 0%, var(--bg) 30%, var(--bg) 100%);
+  background-color: var(--bg);
+  color: var(--bone);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.55;
+  max-width: 44rem;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem 3rem;
+}
+::selection { background: var(--blood); color: var(--bone); }
+a { color: var(--bone); text-decoration-color: var(--blood); text-underline-offset: 0.18em; }
+a:hover { color: var(--blood-hover); }
+header img.logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8), 0 0 28px var(--blood-glow);
+  margin-bottom: 1.25rem;
+}
+h1 {
+  font-family: var(--gothic);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 8vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  margin: 0.25rem 0 0.5rem;
+  text-shadow: 0 1px 0 #000, 0 0 24px var(--blood-glow);
+}
+h1 a { text-decoration: none; }
+.meta {
+  font-family: var(--caps);
+  font-size: 0.78em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bone-dim);
+}
+.item {
+  background: var(--stone);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.9rem 1.1rem;
+  margin: 0.9rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+.item:hover { border-color: var(--blood); }
+.item h2 {
+  font-family: var(--gothic);
+  font-weight: 400;
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.25rem;
+}
+.item h2 a { text-decoration: none; border-bottom: 1px solid var(--blood); }
+.item h2 a:hover { color: var(--blood-hover); border-bottom-color: var(--blood-hover); }
+.item .desc { margin: 0.5rem 0 0; color: var(--bone); }
+.error { color: #e0483e; }
 .subscribe {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  background: #f60; color: #fff; text-decoration: none;
-  font-weight: 700; font-size: 1.05rem; padding: 0.6rem 1rem;
-  border-radius: 0.5rem; margin: 0.75rem 0;
+  background: var(--blood); color: var(--bone); text-decoration: none;
+  font-family: var(--caps); font-weight: 700; font-size: 0.95rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.65rem 1.1rem; border-radius: 4px; margin: 0.75rem 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 }
-.subscribe:hover { background: #e55000; }
+.subscribe:hover { background: var(--blood-hover); color: #fff; }
 .subscribe svg { width: 1.1em; height: 1.1em; flex: none; }
 .copy {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  background: #fff; color: #f60; border: 2px solid #f60;
-  font: inherit; font-weight: 700; font-size: 1.05rem;
-  padding: 0.55rem 1rem; border-radius: 0.5rem; cursor: pointer;
+  background: transparent; color: var(--bone); border: 1px solid var(--line);
+  font-family: var(--caps); font-weight: 700; font-size: 0.95rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.6rem 1.1rem; border-radius: 4px; cursor: pointer;
   margin: 0.75rem 0;
 }
-.copy:hover { background: #fff0e6; }
+.copy:hover { border-color: var(--blood-hover); color: var(--blood-hover); }
 .copy svg { width: 1.1em; height: 1.1em; flex: none; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
-</style>
+footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 0.5rem; }
+:focus-visible { outline: 2px solid var(--blood-hover); outline-offset: 3px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+  </style>
 </head>
 <body>
-<header>
-<h1>nekrofeed</h1>
+  <header>
+  <img class="logo" src="logo.jpg" alt="Nekrofeed — death-metal wordmark over a pile of skulls" width="1200" height="670" loading="eager">
+  <h1>nekrofeed</h1>
 <p class="actions"><a class="subscribe" href="feed.xml" aria-label="Subscribe to the nekrofeed RSS feed">
 <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="3" fill="currentColor" opacity="0.25"/><path d="M3 8.5a4.5 4.5 0 0 1 4.5 4.5H5.5a2.5 2.5 0 0 0-2.5-2.5z" fill="currentColor"/><path d="M3 4.5a8.5 8.5 0 0 1 8.5 8.5h-2a6.5 6.5 0 0 0-6.5-6.5z" fill="currentColor"/><circle cx="4" cy="12" r="1.5" fill="currentColor"/></svg>
 Subscribe (RSS)</a><button type="button" class="copy" id="copyFeed" aria-label="Copy the RSS feed URL to clipboard">
