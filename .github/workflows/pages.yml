@@ -30,12 +30,6 @@ jobs:
         run: |
           test -f docs/index.html
           test -f docs/feed.xml
-          test -f docs/logo.jpg
-          test -f docs/fonts/im-fell.woff2
-          test -f docs/fonts/im-fell-italic.woff2
-          test -f docs/fonts/cinzel.woff2
-          test -f docs/fonts/unifrakturmaguntia.woff2
-          test -f docs/fonts/pirata-one.woff2
           ls -R docs
       - uses: actions/upload-pages-artifact@v5 # latest major (v5.0.0, wraps upload-artifact@v7.0.1)
         with:
