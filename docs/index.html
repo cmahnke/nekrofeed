@@ -94,10 +94,13 @@ header img.logo {
 h1 {
   font-family: var(--gothic);
   font-weight: 400;
-  font-size: clamp(2.75rem, 8vw, 4rem);
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
   line-height: 1.15;
   letter-spacing: 0.02em;
   margin: 0.25rem 0 0.5rem;
+  text-align: center;
+  font-variant: small-caps;
+  font-variant-caps: small-caps;
   text-shadow: 0 1px 0 #000, 0 0 24px var(--blood-glow);
 }
 h1 a { text-decoration: none; }
@@ -118,15 +121,15 @@ h1 a { text-decoration: none; }
 }
 .item:hover { border-color: var(--blood); }
 .item h2 {
-  font-family: var(--gothic);
+  font-family: var(--serif);
   font-weight: 400;
-  font-size: 1.9rem;
+  font-size: 1.45rem;
   line-height: 1.2;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
   margin: 0 0 0.25rem;
 }
-.item h2 a { text-decoration: none; border-bottom: 1px solid var(--blood); }
-.item h2 a:hover { color: var(--blood-hover); border-bottom-color: var(--blood-hover); }
+.item h2 a { text-decoration: none; }
+.item h2 a:hover { color: var(--blood-hover); }
 .item .desc { margin: 0.5rem 0 0; color: var(--bone); }
 .error { color: #e0483e; }
 .subscribe {
@@ -195,7 +198,8 @@ function makeItem(item) {
   if (link) {
     const a = document.createElement("a");
     a.href = link;
-    a.rel = "noopener";
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
     a.textContent = title;
     h.appendChild(a);
   } else {
