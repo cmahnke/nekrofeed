@@ -5,10 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Workflow-level minimum; pages/id-token granted only on the deploy job.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -17,14 +16,26 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read # checkout + configure-pages need read only
+      pages: write # deploy-pages: create Pages deployment
+      id-token: write # deploy-pages: OIDC JWT for origin validation
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/checkout@v7 # latest major (v7.0.1, 20 Jul 2026)
+      - uses: actions/configure-pages@v6 # latest major (v6.0.0, 25 Mar 2026)
+      - name: Verify docs
+        run: |
+          test -f docs/index.html
+          test -f docs/feed.xml
+          ls -R docs
+      - uses: actions/upload-pages-artifact@v5 # latest major (v5.0.0, wraps upload-artifact@v7.0.1)
         with:
-          path: "docs"
+          name: github-pages # explicit — matches deploy default (action.yml)
+          path: ./docs # ./-prefixed, unambiguous
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v5 # latest major (v5.0.1, 01 Sep 2026)
+        with:
+          artifact_name: github-pages # explicit — matches upload
