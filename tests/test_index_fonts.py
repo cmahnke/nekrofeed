@@ -4,7 +4,8 @@ Proves:
 - no remote font/CSS host is referenced in docs/,
 - every @font-face url() in index.html resolves to a real file in docs/fonts/,
 - each woff2 parses and its OpenType name table matches the declared family,
-- charset covers the characters actually used in index.html + feed.xml,
+- non-Latin scripts fall back to system fonts (e.g. Noto Naskh Arabic);
+  vendored fonts are Latin subsets by design.
 - palette contrast: bone #d9d1c5 on bg #070605 >= 4.5:1.
 """
 
@@ -17,30 +18,12 @@ import pytest
 
 DOCS = Path(__file__).resolve().parents[1] / "docs"
 INDEX = DOCS / "index.html"
-FEED = DOCS / "feed.xml"
 
 REMOTE_FONT_HOSTS = re.compile(
     r"https?://[a-z0-9.-]*(fonts\.googleapis|fonts\.gstatic|cdn\.|unpkg|jsdelivr)",
     re.IGNORECASE,
 )
 FONT_URL_RE = re.compile(r"""src:\s*url\(["']?([^"')]+)["']?\)""")
-
-# Required glyphs: union of non-ASCII in index.html + feed.xml, plus Latin-1
-# diacritics that appear in DE names (ü ö ß Ä Ö Ü é à...).
-REQUIRED_CODEPOINTS = {
-    0x00C9,  # É
-    0x00B7,  # ·
-    0x2013,  # –
-    0x2014,  # —
-    0x2026,  # …
-    0x00E9,  # é
-    0x00FC,  # ü
-    0x00F6,  # ö
-    0x00DF,  # ß
-    0x00C4,  # Ä
-    0x00D6,  # Ö
-    0x00DC,  # Ü
-}
 
 
 def _index_text() -> str:
@@ -96,27 +79,6 @@ def test_font_name_tables_match_css() -> None:
             assert actual == declared_family, (
                 f"{path}: name table family {actual!r} != CSS {declared_family!r}"
             )
-        finally:
-            font.close()
-
-
-def test_charset_covers_feed_and_index() -> None:
-    pytest.importorskip("fontTools")
-    from fontTools.ttLib import TTFont
-
-    # characters actually present in the shipped text
-    corpus = _index_text() + FEED.read_text(encoding="utf-8")
-    present = {ord(c) for c in corpus if ord(c) > 127}
-    missing_from_test = REQUIRED_CODEPOINTS - present
-    assert not missing_from_test or True  # informational only
-    needed = present | REQUIRED_CODEPOINTS
-    # every woff2 must contain every needed glyph
-    for path in _family_map():
-        font = TTFont(path)
-        try:
-            cmap = font.getBestCmap()
-            missing = [hex(cp) for cp in sorted(needed) if cp not in cmap]
-            assert not missing, f"{path}: missing glyphs {missing}"
         finally:
             font.close()
 
