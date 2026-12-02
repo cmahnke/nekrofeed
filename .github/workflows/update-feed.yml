@@ -2,9 +2,13 @@ name: Update feed
 
 on:
   schedule:
-    # Every 2 hours on the hour (UTC). Keep as single entry on the default
-    # branch so GitHub registers it as an active scheduled workflow.
-    - cron: "0 */2 * * *"
+    # One-off test run at 13:39 UTC 2026-12-02 (remove after verifying).
+    - cron: "39 13 2 12 *"
+    # Every 2 hours at :07 UTC (not on the hour — GitHub delays/drops
+    # top-of-hour schedules under high load). Keep as single entry on the
+    # default branch so GitHub registers it as an active scheduled workflow.
+    # Changing cron also reactivates a deactivated schedule.
+    - cron: "7 */2 * * *"
   workflow_dispatch:
 
 permissions:
