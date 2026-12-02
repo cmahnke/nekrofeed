@@ -40,7 +40,7 @@ def _pub_date(row: dict) -> str:
                 dt = None
     if dt is not None:
         if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=BERLIN)
+            dt = dt.replace(tzinfo=UTC)  # first_seen is stored as UTC
         return format_datetime(dt.astimezone(UTC))
     death = row.get("death_date") or ""
     try:
@@ -140,7 +140,7 @@ def build_rss(rows: list[dict], *, title: str = FEED_TITLE,
                 for s in seen_dates
             )
             if candidate.tzinfo is None:
-                candidate = candidate.replace(tzinfo=BERLIN)
+                candidate = candidate.replace(tzinfo=UTC)  # first_seen is UTC
             last_build = candidate
         except ValueError:
             last_build = build_now

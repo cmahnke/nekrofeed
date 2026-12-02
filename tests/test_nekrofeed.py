@@ -149,7 +149,10 @@ def test_build_rss_is_well_formed_and_sorted() -> None:
     assert items[0].find("pubDate").text is not None
     assert "02 Dec 2026" in items[0].find("pubDate").text
     assert items[0].find("pubDate").text.endswith("+0000")  # UTC first_seen
+    # pubDate must equal first_seen exactly (stored as UTC, no offset shift).
+    assert "06:00:00 +0000" in items[0].find("pubDate").text
     assert "01 Dec 2026" in items[1].find("pubDate").text
+    assert "06:00:00 +0000" in items[1].find("pubDate").text
     # Sources category rendered without JSON brackets/quotes.
     assert items[1].find("description").text is not None
     assert "[sources: de, en]" in items[1].find("description").text
