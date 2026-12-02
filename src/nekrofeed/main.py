@@ -101,11 +101,20 @@ def run(dry_run: bool = False, force: bool = False) -> dict:
     rows, meta = collect(year, month, dry_run=dry_run)
 
     # No-op early-exit: neither source page changed since the last run.
-    # Stops 2-hourly empty commits and redundant DB/RSS writes.
+    # The DB is still re-read and the RSS regenerated so a stale or
+    # mis-ordered docs/feed.xml gets resynced and committed — otherwise the
+    # update job produces no push and Pages never redeploys.
     if not dry_run and not force and not changed_since(
         config.STATE_PATH, meta["de_revid"], meta["en_revid"]
     ):
+        conn = storage.connect(config.DB_PATH)
         meta["new_in_run"] = 0
+        meta["count_total"] = len(storage.fetch_all(conn))
+        if config.DB_PATH.exists():
+            all_rows = storage.fetch_all(conn)
+            config.DOCS_DIR.mkdir(parents=True, exist_ok=True)
+            config.FEED_PATH.write_text(build_rss(all_rows), encoding="utf-8")
+        conn.close()
         meta["skipped"] = True
         return meta
 

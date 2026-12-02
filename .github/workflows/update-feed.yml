@@ -2,26 +2,33 @@ name: Update feed
 
 on:
   schedule:
-    # Every 2 hours on the hour (UTC). GitHub cron has no 90-min option;
-    # 120 min is the closest single-line alternative.
+    # Every 2 hours on the hour (UTC). Keep as single entry on the default
+    # branch so GitHub registers it as an active scheduled workflow.
     - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-feed
+  cancel-in-progress: true
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: true
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install
         run: pip install -e .
       - name: Build feed
-        run: python -m nekrofeed
+        run: python -m nekrofeed --force
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
@@ -32,4 +39,5 @@ jobs:
             exit 0
           fi
           git commit -m "Update feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase || true
           git push

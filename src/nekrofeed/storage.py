@@ -120,11 +120,17 @@ def upsert(conn: sqlite3.Connection, rows: list[dict]) -> int:
 
 
 def fetch_all(conn: sqlite3.Connection) -> list[dict]:
-    """All deaths, newest died first (pubDate sort key)."""
+    """All deaths, newest died first (pubDate sort key).
+
+    Latest ``death_date`` at top; same-day ties broken by most recently
+    added (``first_seen``) then most recently ``updated``, so the most
+    recently discovered item is always first in the feed/theme.
+    """
     return [
         dict(r)
         for r in conn.execute(
             "SELECT * FROM deaths ORDER BY death_date DESC, "
+            "first_seen DESC, updated DESC, "
             "COALESCE(name_en, name_de) ASC"
         ).fetchall()
     ]
@@ -136,7 +142,8 @@ def fetch_month(conn: sqlite3.Connection, year: int, month: int) -> list[dict]:
         dict(r)
         for r in conn.execute(
             "SELECT * FROM deaths WHERE death_date LIKE ? "
-            "ORDER BY death_date DESC, COALESCE(name_en, name_de) ASC",
+            "ORDER BY death_date DESC, first_seen DESC, updated DESC, "
+            "COALESCE(name_en, name_de) ASC",
             (prefix + "%",),
         ).fetchall()
     ]

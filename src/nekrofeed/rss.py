@@ -71,11 +71,29 @@ def _guid(row: dict) -> tuple[str, bool]:
     return str(key), False
 
 
+def _sort_key(row: dict) -> tuple[str, str, str, str]:
+    """Sort key: latest death_date first, then most recently added."""
+    return (
+        row.get("death_date") or "",
+        row.get("first_seen") or "",
+        row.get("updated") or "",
+        _display_name(row),
+    )
+
+
 def build_rss(rows: list[dict], *, title: str = FEED_TITLE,
               description: str = FEED_DESCRIPTION,
               self_url: str = FEED_SELF_URL,
               now: datetime | None = None) -> str:
-    """Serialize rows (already sorted) to an RSS 2.0 document."""
+    """Serialize rows to an RSS 2.0 document, latest item at top.
+
+    Rows are defensively sorted (death_date DESC, first_seen DESC) here so
+    the feed is always newest-first regardless of the caller's order.
+    """
+    ordered = sorted(rows, key=_sort_key, reverse=True)
+    build_now = now if now is not None else datetime.now(BERLIN)
+    if build_now.tzinfo is None:
+        build_now = build_now.replace(tzinfo=BERLIN)
     rss_el = ET.Element("rss", {"version": "2.0",
                                 "xmlns:atom": "http://www.w3.org/2005/Atom"})
     channel = ET.SubElement(rss_el, "channel")
@@ -85,7 +103,8 @@ def build_rss(rows: list[dict], *, title: str = FEED_TITLE,
     ET.SubElement(channel, "language").text = "de,en"
     ET.SubElement(channel, "atom:link",
                   {"href": self_url, "rel": "self", "type": "application/rss+xml"})
-    for row in rows:
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(build_now)
+    for row in ordered:
         # Skip rows without a sortable date.
         if not row.get("death_date"):
             continue
