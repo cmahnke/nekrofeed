@@ -27,11 +27,18 @@ CREATE TABLE IF NOT EXISTS deaths (
     sources TEXT NOT NULL DEFAULT '[]',
     first_seen TEXT NOT NULL,
     last_seen TEXT NOT NULL,
-    updated TEXT NOT NULL
+    updated TEXT NOT NULL,
+    wiki_edit_at TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_deaths_date ON deaths(death_date);
 CREATE INDEX IF NOT EXISTS idx_deaths_qid ON deaths(qid);
 """
+
+# Columns added after the initial schema; applied idempotently on connect()
+# so existing DBs gain them without a destructive migration.
+_LATE_COLUMNS: dict[str, str] = {
+    "wiki_edit_at": "TEXT",
+}
 
 
 def slugify(name: str) -> str:
@@ -55,14 +62,28 @@ def connect(db_path: Path) -> sqlite3.Connection:
     conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
+    # Idempotent migration for columns added after the initial schema.
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(deaths)").fetchall()}
+    for name, ddl in _LATE_COLUMNS.items():
+        if name not in cols:
+            conn.execute(f"ALTER TABLE deaths ADD COLUMN {name} {ddl}")
+    conn.commit()
     return conn
 
 
 def merge_entries(key: str, entries: list[dict], now: str) -> dict:
-    """Merge de/en partial dicts into one storage row dict."""
+    """Merge de/en partial dicts into one storage row dict.
+
+    ``wiki_edit_at`` is the source-page revision timestamp captured at
+    first discovery (latest known across languages). It is set once and
+    never rewritten by upserts, mirroring ``first_seen``.
+    """
     de = next((e for e in entries if e.get("lang") == "de"), {})
     en = next((e for e in entries if e.get("lang") == "en"), {})
     sources = sorted({e["lang"] for e in entries if e.get("lang")})
+    wiki_edits = sorted(
+        {e["wiki_edit_at"] for e in entries if e.get("wiki_edit_at")}
+    )
     return {
         "key": key,
         "qid": de.get("qid") or en.get("qid"),
@@ -81,6 +102,7 @@ def merge_entries(key: str, entries: list[dict], now: str) -> dict:
         "first_seen": now,
         "last_seen": now,
         "updated": now,
+        "wiki_edit_at": wiki_edits[-1] if wiki_edits else None,
     }
 
 
@@ -95,15 +117,17 @@ def upsert(conn: sqlite3.Connection, rows: list[dict]) -> int:
             cur.execute(
                 """INSERT INTO deaths (key, qid, death_date, name_de, name_en,
                    occupation_de, occupation_en, age_de, age_en, url_de, url_en,
-                   ref_de, ref_en, sources, first_seen, last_seen, updated)
+                   ref_de, ref_en, sources, first_seen, last_seen, updated,
+                   wiki_edit_at)
                    VALUES (:key, :qid, :death_date, :name_de, :name_en,
                    :occupation_de, :occupation_en, :age_de, :age_en,
                    :url_de, :url_en, :ref_de, :ref_en, :sources,
-                   :first_seen, :last_seen, :updated)""",
+                   :first_seen, :last_seen, :updated, :wiki_edit_at)""",
                 r,
             )
         else:
-            # Refresh source texts/names, keep original first_seen.
+            # Refresh source texts/names, keep original first_seen and
+            # wiki_edit_at (frozen at first discovery).
             cur.execute(
                 """UPDATE deaths SET qid = COALESCE(:qid, qid),
                    name_de = :name_de, name_en = :name_en,
@@ -120,17 +144,17 @@ def upsert(conn: sqlite3.Connection, rows: list[dict]) -> int:
 
 
 def fetch_all(conn: sqlite3.Connection) -> list[dict]:
-    """All deaths, newest died first (pubDate sort key).
+    """All deaths, most-recently first-seen first (pubDate sort key).
 
-    Latest ``death_date`` at top; same-day ties broken by most recently
-    added (``first_seen``) then most recently ``updated``, so the most
-    recently discovered item is always first in the feed/theme.
+    ``pubDate`` is ``first_seen``; ordering by it keeps DB order and feed
+    order identical. ``death_date`` breaks ties (entries lists usually
+    share a single run time).
     """
     return [
         dict(r)
         for r in conn.execute(
-            "SELECT * FROM deaths ORDER BY death_date DESC, "
-            "first_seen DESC, updated DESC, "
+            "SELECT * FROM deaths ORDER BY first_seen DESC, "
+            "death_date DESC, updated DESC, "
             "COALESCE(name_en, name_de) ASC"
         ).fetchall()
     ]
@@ -142,7 +166,7 @@ def fetch_month(conn: sqlite3.Connection, year: int, month: int) -> list[dict]:
         dict(r)
         for r in conn.execute(
             "SELECT * FROM deaths WHERE death_date LIKE ? "
-            "ORDER BY death_date DESC, first_seen DESC, updated DESC, "
+            "ORDER BY first_seen DESC, death_date DESC, updated DESC, "
             "COALESCE(name_en, name_de) ASC",
             (prefix + "%",),
         ).fetchall()

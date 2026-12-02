@@ -25,7 +25,7 @@ def _wiki_url(lang: str, title: str | None) -> str | None:
         title.replace(" ", "_"), safe="/:@%")
 
 
-def _entry_dict(e: Entry, qid: str | None) -> dict:
+def _entry_dict(e: Entry, qid: str | None, wiki_edit_at: str | None = None) -> dict:
     return {
         "lang": e.lang,
         "name": e.name,
@@ -36,6 +36,7 @@ def _entry_dict(e: Entry, qid: str | None) -> dict:
         "age": e.age,
         "url": _wiki_url(e.lang, e.article_title),
         "ref_url": e.ref_url,
+        "wiki_edit_at": wiki_edit_at,
     }
 
 
@@ -64,7 +65,9 @@ def collect(
     for e in entries:
         qids = de_qids if e.lang == "de" else en_qids
         qid = qids.get(e.article_title or "")
-        partial = _entry_dict(e, qid)
+        partial = _entry_dict(
+            e, qid, de_rev.timestamp if e.lang == "de" else en_rev.timestamp
+        )
         if qid:
             key = f"qid:{qid}"
         else:
@@ -78,7 +81,9 @@ def collect(
     meta = {
         "year": year, "month": month,
         "de_title": de_title, "de_revid": de_rev.revid,
+        "de_rev_timestamp": de_rev.timestamp,
         "en_title": en_title, "en_revid": en_rev.revid,
+        "en_rev_timestamp": en_rev.timestamp,
         "entries": len(entries),
         "deaths": len(rows),
         "new_in_run": 0,  # filled in by caller after DB diff

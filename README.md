@@ -42,9 +42,14 @@ tests/            fixtures + unit tests (offline)
 - DE and EN entries for the same person merge into one row keyed by
   `qid:{QID}`; redlinks without an article fall back to
   `slug:{name}|{death_date}` and are retried on every run.
-- RSS item GUID is the Wikidata item URL (stable); `pubDate` is the death
-  date at 12:00 Europe/Berlin, so the feed is sorted by death date and
-  does not reorder on every run.
+- RSS item GUID is the Wikidata item URL (stable); `pubDate` is the
+  discovery time (`first_seen`, the run at which the entry was first
+  observed, stored frozen in the DB and never rewritten), so the feed is
+  sorted newest-discovered-first and does not reorder on every run. The
+  source page's last-edit time is kept as `wiki_edit:{timestamp}` (and
+  `first_seen:{…}`) categories, never as `pubDate` (it is page-level,
+  not per-entry); `lastBuildDate` is the newest `first_seen` so the file
+  is stable between runs that add nothing.
 - `state.json` stores page revision IDs; if neither page changed, the
   run is a no-op (no new DB rows, no feed churn).
 

@@ -39,6 +39,7 @@ class PageRevision:
     pageid: int | None
     revid: int | None
     content: str  # wikitext (empty string if missing)
+    timestamp: str | None = None  # ISO 8601 UTC, e.g. 2026-12-02T07:00:00Z
 
 
 def _parse_retry_after(headers) -> float | None:
@@ -95,14 +96,19 @@ def _api_url(lang: str, params: dict) -> str:
 
 
 def fetch_wikitext(lang: str, title: str) -> PageRevision:
-    """Fetch the current wikitext of a single page."""
+    """Fetch the current wikitext of a single page.
+
+    Also returns the current revision's timestamp (one extra field on
+    the existing request, no additional API call) so callers can record
+    when the list page itself was last edited.
+    """
     data = _get_json(
         _api_url(
             lang,
             {
                 "action": "query",
                 "prop": "revisions",
-                "rvprop": "ids|content",
+                "rvprop": "ids|timestamp|content",
                 "rvslots": "main",
                 "titles": title,
             },
@@ -119,7 +125,8 @@ def fetch_wikitext(lang: str, title: str) -> PageRevision:
     rev = revs[0]
     content = rev.get("slots", {}).get("main", {}).get("content", "")
     return PageRevision(title=page.get("title", title), pageid=page.get("pageid"),
-                        revid=rev.get("revid"), content=content)
+                        revid=rev.get("revid"), content=content,
+                        timestamp=rev.get("timestamp"))
 
 
 def batch_page_qids(lang: str, titles: list[str]) -> dict[str, str]:

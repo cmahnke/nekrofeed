@@ -78,11 +78,13 @@ def test_dedup_qid_merge(tmp_path) -> None:  # noqa: ANN001
     de = {"lang": "de", "name": "Michael Caine", "qid": "Q123",
           "death_date": "2026-12-01", "occupation": "britischer Schauspieler",
           "age": "93", "url": "https://de.wikipedia.org/wiki/Michael_Caine",
-          "ref_url": "https://deadline.com/x"}
+          "ref_url": "https://deadline.com/x",
+          "wiki_edit_at": "2026-11-30T23:00:00Z"}
     en = {"lang": "en", "name": "Sir Michael Caine", "qid": "Q123",
           "death_date": "2026-12-01", "occupation": "English actor",
           "age": "93", "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-          "ref_url": "https://deadline.com/x"}
+          "ref_url": "https://deadline.com/x",
+          "wiki_edit_at": "2026-12-01T01:00:00Z"}
     rows = storage.upsert(conn, [
         storage.merge_entries("qid:Q123", [de], now),
         storage.merge_entries("qid:Q123", [de, en], now),
@@ -93,6 +95,25 @@ def test_dedup_qid_merge(tmp_path) -> None:  # noqa: ANN001
     assert all_rows[0]["qid"] == "Q123"
     # Second upsert refreshed the row (sources now include en).
     assert "en" in all_rows[0]["sources"]
+    # wiki_edit_at = source revision timestamp at first discovery, frozen
+    # thereafter (second upsert must not rewrite it).
+    assert all_rows[0]["wiki_edit_at"] == "2026-11-30T23:00:00Z"
+    assert all_rows[0]["first_seen"] == now
+    conn.close()
+
+
+def test_upsert_freezes_first_seen_and_wiki_edit_at(tmp_path) -> None:  # noqa: ANN001
+    conn = storage.connect(tmp_path / "t.db")
+    e1 = {"lang": "de", "name": "X", "qid": "Q9", "death_date": "2026-12-01",
+          "occupation": "", "age": "1", "url": "", "ref_url": "",
+          "wiki_edit_at": "2026-11-30T00:00:00Z"}
+    storage.upsert(conn, [storage.merge_entries("qid:Q9", [e1], "2026-12-01T01:00:00Z")])
+    e2 = {**e1, "wiki_edit_at": "2026-12-02T00:00:00Z"}
+    storage.upsert(conn, [storage.merge_entries("qid:Q9", [e2], "2026-12-02T01:00:00Z")])
+    row = storage.fetch_all(conn)[0]
+    assert row["first_seen"] == "2026-12-01T01:00:00Z"  # never rewritten
+    assert row["wiki_edit_at"] == "2026-11-30T00:00:00Z"  # frozen likewise
+    assert row["last_seen"] == "2026-12-02T01:00:00Z"
     conn.close()
 
 
@@ -106,11 +127,16 @@ def test_build_rss_is_well_formed_and_sorted() -> None:
          "name_en": "B Person", "name_de": "B Person", "occupation_en": "x",
          "occupation_de": "", "age_en": "1", "age_de": "",
          "url_en": "https://en.wikipedia.org/wiki/B", "url_de": "",
-         "ref_en": "", "ref_de": "", "sources": '["en"]'},
+         "ref_en": "", "ref_de": "", "sources": '["en"]',
+         "first_seen": "2026-12-02T06:00:00Z", "updated": "2026-12-02T06:00:00Z",
+         "wiki_edit_at": "2026-12-02T05:30:00Z"},
         {"qid": "Q1", "key": "qid:Q1", "death_date": "2026-12-01",
          "name_en": "A Person", "name_de": "A Person", "occupation_en": "y",
          "occupation_de": "", "age_en": "2", "age_de": "",
-         "url_en": "", "url_de": "", "ref_en": "", "ref_de": "", "sources": '["de","en"]'},
+         "url_en": "", "url_de": "", "ref_en": "", "ref_de": "",
+         "sources": '["de","en"]',
+         "first_seen": "2026-12-01T06:00:00Z", "updated": "2026-12-01T06:00:00Z",
+         "wiki_edit_at": "2026-12-01T05:30:00Z"},
     ]
     xml = build_rss(rows)
     root = ET.fromstring(xml)
@@ -119,13 +145,37 @@ def test_build_rss_is_well_formed_and_sorted() -> None:
     assert len(items) == 2
     guids = [i.find("guid").text for i in items]
     assert "https://www.wikidata.org/wiki/Q1" in guids
-    # Descending by death date: 12-02 first.
+    # Descending by first_seen (= pubDate): later discovery first.
     assert items[0].find("pubDate").text is not None
-    assert "02 Dec" in items[0].find("pubDate").text
-    assert "01 Dec" in items[1].find("pubDate").text
+    assert "02 Dec 2026" in items[0].find("pubDate").text
+    assert items[0].find("pubDate").text.endswith("+0000")  # UTC first_seen
+    assert "01 Dec 2026" in items[1].find("pubDate").text
     # Sources category rendered without JSON brackets/quotes.
     assert items[1].find("description").text is not None
     assert "[sources: de, en]" in items[1].find("description").text
+    # Wiki edit / first_seen / death date categories present.
+    cats0 = [c.text for c in items[0].findall("category")]
+    assert "death_date:2026-12-02" in cats0
+    assert "wiki_edit:2026-12-02T05:30:00Z" in cats0
+    assert "first_seen:2026-12-02T06:00:00Z" in cats0
+
+
+def test_build_rss_pubdate_falls_back_to_death_date() -> None:
+    """Rows without first_seen keep the old death-date-at-noon pubDate."""
+    rows = [
+        {"qid": "Q1", "key": "qid:Q1", "death_date": "2026-12-01",
+         "name_en": "A Person", "name_de": "", "occupation_en": "",
+         "occupation_de": "", "age_en": "", "age_de": "",
+         "url_en": "", "url_de": "", "ref_en": "", "ref_de": "",
+         "sources": '["de"]'},  # no first_seen / updated / wiki_edit_at
+    ]
+    xml = build_rss(rows)
+    item = ET.fromstring(xml).find("channel").find("item")
+    pub = item.find("pubDate").text or ""
+    assert "01 Dec 2026" in pub
+    # 12:00 Berlin (CET, UTC+1 in December) rendered in UTC.
+    assert "11:00:00 +0000" in pub
+    assert "wiki_edit:" not in pub  # missing fields never leak into pubDate
 
 
 # ---------------------------------------------------------------------------
