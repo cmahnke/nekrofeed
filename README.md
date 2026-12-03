@@ -102,7 +102,8 @@ User-Agent header (`config.py`, default `NekloFeed/1.0 …`).
 - `lint-test` runs `ruff check .` + `pytest -q` (plus a check that `docs/`
   fonts are vendored, no CDN references) on every pipeline.
 - `update-feed` runs only on the **pipeline schedule** (every 2 hours at :07
-  UTC) and via *Run pipeline* (web). It executes `python -m nekrofeed --force`,
+  UTC), via *Run pipeline* (web), and via **pipeline trigger token** (webhook).
+  It executes `python -m nekrofeed --force`,
   then commits `data/` (DB, state, archive) and `docs/` if changed — the commit
   message carries `[ci skip]` so the bot push does not re-trigger pipelines —
   and pushes using the job token. The `resource_group` serializes runs so two
@@ -114,6 +115,19 @@ The schedule lives in CI/CD → **Schedules** (project setting, not in the
 repository), created with cron `7 */2 * * *` on `main`. The Pages feed is
 rebuilt on each deploy but never committed back, so the deployed `feed.xml`
 can differ from the committed one.
+
+### On-demand update (webhook)
+
+A pipeline trigger token (`feed-update-webhook`, project setting CI/CD →
+Pipeline trigger tokens) allows kicking off an update run from anywhere:
+
+```bash
+curl -s -X POST -F token="$(cat .gitlab-trigger-token)" -F ref=main \
+  https://gitlab.gwdg.de/api/v4/projects/61972/trigger/pipeline
+```
+
+The token is kept in the gitignored `.gitlab-trigger-token` file locally and
+can be revoked any time in the project settings.
 
 ## Attribution
 

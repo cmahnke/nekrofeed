@@ -26,6 +26,7 @@ update-feed:
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule"
     - if: $CI_PIPELINE_SOURCE == "web"
+    - if: $CI_PIPELINE_SOURCE == "trigger"
   resource_group: update-feed
   script:
     - python -m pip install --upgrade pip

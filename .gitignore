@@ -51,5 +51,8 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
+# Local secrets
+.gitlab-trigger-token
+
 # Local scratch (generated feed + DB snapshots are intentionally tracked)
 # data/ and docs/feed.xml are committed by GitHub Actions; see README.
