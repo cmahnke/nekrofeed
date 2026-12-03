@@ -5,8 +5,8 @@
 Aggregator for notable deaths from Wikipedia's Nekrolog lists (German + English),
 deduplicated via Wikidata QID, published as a single RSS 2.0 feed.
 
-- Live site: [https://cmahnke.github.io/nekrofeed/](https://cmahnke.github.io/nekrofeed/)
-- RSS feed: [https://cmahnke.github.io/nekrofeed/feed.xml](https://cmahnke.github.io/nekrofeed/feed.xml)
+- Live site: [https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/](https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/)
+- RSS feed: [https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/feed.xml](https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/feed.xml)
 
 ## Sources
 
@@ -41,10 +41,7 @@ docs/             feed.xml (generated) + index.html, logo.jpg, fonts/ (static)
 assets/           logo.jpeg (README header; not deployed to Pages)
 pyproject.toml    ruff + pytest config (runtime is stdlib-only)
 tests/            fixtures + unit tests (offline)
-.github/workflows/update-feed.yml   (scheduled)
-.github/workflows/pages.yml         (deploys docs/ to Pages)
-.github/workflows/ci.yml            (lint + test)
-.github/dependabot.yml              (weekly GitHub Actions updates)
+.gitlab-ci.yml    lint+test, scheduled feed update, GitLab Pages deploy
 ```
 
 ## Behaviour
@@ -98,20 +95,23 @@ User-Agent header (`config.py`, default `NekloFeed/1.0 …`).
 
 ## Scheduling
 
-[.github/workflows/update-feed.yml](.github/workflows/update-feed.yml) runs `0 */2 * * *` (every 2 hours,
-single line) plus manual `workflow_dispatch`. On each run it executes
-`python -m nekrofeed --force`, then commits `data/` (DB, state, archive) and `docs/` if changed.
-[.github/workflows/pages.yml](.github/workflows/pages.yml) deploys `docs/` to GitHub Pages
-(`peaceiris/actions-gh-pages`, branch `gh-pages`) when `main` is pushed with changes to
-`docs/**` or `data/**`, after the Update feed workflow run completes, and on manual dispatch.
-[.github/workflows/ci.yml](.github/workflows/ci.yml) runs `ruff check .` + `pytest -q`
-on push/pull request and via manual dispatch, including a check that `docs/` fonts are
-vendored (no CDN references).
+[.gitlab-ci.yml](.gitlab-ci.yml) defines three jobs:
 
-Setup (once, in the GitHub web UI): Settings → Pages → Source = **Deploy from
-branch → `gh-pages`** branch, root. The Pages feed is rebuilt from `main`
-(`python -m nekrofeed --force`) but never committed back, so the deployed
-`feed.xml` can differ from the committed one.
+- `lint-test` runs `ruff check .` + `pytest -q` (plus a check that `docs/`
+  fonts are vendored, no CDN references) on every pipeline.
+- `update-feed` runs only on the **pipeline schedule** (every 2 hours at :07
+  UTC) and via *Run pipeline* (web). It executes `python -m nekrofeed --force`,
+  then commits `data/` (DB, state, archive) and `docs/` if changed — the commit
+  message carries `[ci skip]` so the bot push does not re-trigger pipelines —
+  and pushes using the job token. The `resource_group` serializes runs so two
+  updates never race.
+- `pages` rebuilds the feed (`python -m nekrofeed --force`) and publishes
+  `docs/` via GitLab Pages on every `main` pipeline.
+
+The schedule lives in CI/CD → **Schedules** (project setting, not in the
+repository), created with cron `7 */2 * * *` on `main`. The Pages feed is
+rebuilt on each deploy but never committed back, so the deployed `feed.xml`
+can differ from the committed one.
 
 ## Attribution
 

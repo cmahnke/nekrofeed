@@ -1,0 +1,63 @@
+stages:
+  - test
+  - deploy
+
+lint-test:
+  stage: test
+  image: python:3.12
+  script:
+    - python -m pip install --upgrade pip
+    - pip install -e .
+    - pip install pytest ruff fonttools brotli
+    - ruff check .
+    - |
+      if grep -rEi "fonts\.googleapis|fonts\.gstatic|cdn\.jsdelivr|unpkg\.com" docs/ --include='*.html' --include='*.css' --include='*.xml'; then
+        echo "CDN reference found in docs/ - failing"
+        exit 1
+      fi
+    - ls -lh docs/fonts/*.woff2 docs/fonts/*OFL.txt docs/fonts/NOTICE.md docs/logo.jpg
+    - test -f docs/index.html
+    - test -f docs/feed.xml
+    - python -m pytest -q
+
+update-feed:
+  stage: test
+  image: python:3.12
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - if: $CI_PIPELINE_SOURCE == "web"
+  resource_group: update-feed
+  script:
+    - python -m pip install --upgrade pip
+    - pip install -e .
+    - python -m nekrofeed --force
+    - git config user.name "nekrofeed-bot"
+    - git config user.email "nekrofeed-bot@noreply.gitlab.gwdg.de"
+    - git remote set-url origin "https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.gwdg.de/cmahnke/nekrofeed.git"
+    - git add data/ docs/
+    - |
+      if git diff --cached --quiet; then
+        echo "No changes."
+        exit 0
+      fi
+    - git commit -m "Update feed $(date -u +%Y-%m-%dT%H:%MZ) [ci skip]"
+    - git pull --rebase || true
+    - git push
+
+pages:
+  stage: deploy
+  image: python:3.12
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  script:
+    - python -m pip install --upgrade pip
+    - pip install -e .
+    - python -m nekrofeed --force
+    - test -f docs/index.html
+    - test -f docs/feed.xml
+    - ls -R docs
+    - mkdir -p public
+    - cp -r docs/. public/
+  artifacts:
+    paths:
+      - public
