@@ -42,6 +42,8 @@ assets/           logo.jpeg (README header; not deployed to Pages)
 pyproject.toml    ruff + pytest config (runtime is stdlib-only)
 tests/            fixtures + unit tests (offline)
 .gitlab-ci.yml    lint+test, scheduled feed update, GitLab Pages deploy
+.github/          original GitHub Actions workflows + dependabot.yml
+                  (kept for reference / a possible return to GitHub)
 ```
 
 ## Behaviour

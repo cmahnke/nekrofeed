@@ -1,0 +1,47 @@
+name: Update feed
+
+on:
+  schedule:
+    # One-off test run at 13:39 UTC 2026-12-02 (remove after verifying).
+    - cron: "39 13 2 12 *"
+    # Every 2 hours at :07 UTC (not on the hour — GitHub delays/drops
+    # top-of-hour schedules under high load). Keep as single entry on the
+    # default branch so GitHub registers it as an active scheduled workflow.
+    # Changing cron also reactivates a deactivated schedule.
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e .
+      - name: Build feed
+        run: python -m nekrofeed --force
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Update feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase || true
+          git push
