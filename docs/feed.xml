@@ -5,7 +5,40 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 12:15:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:02:57 +0000</lastBuildDate>
+    <item>
+      <title>S. C. Dharmadhikari</title>
+      <link>https://en.wikipedia.org/wiki/S._C._Dharmadhikari</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q85909619</guid>
+      <pubDate>Thu, 03 Dec 2026 16:02:57 +0000</pubDate>
+      <description>Indian jurist, judge of the Bombay High Court (2003–2020). (66) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/S._C._Dharmadhikari"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://timesofindia.indiatimes.com/city/mumbai/ex-bombay-high-court-judge-justice-s-c-dharmadhikari-is-no-more-funeral-on-friday/articleshow/136417626.cms"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-03T15:46:10Z</category>
+      <category>first_seen:2026-12-03T16:02:57Z</category>
+    </item>
+    <item>
+      <title>Thomas Burgener</title>
+      <link>https://en.wikipedia.org/wiki/Thomas_Burgener</link>
+      <guid isPermaLink="false">slug:thomas-burgener|2026-12-02</guid>
+      <pubDate>Thu, 03 Dec 2026 16:02:57 +0000</pubDate>
+      <description>Swiss politician, member of the Grand Council of Valais (1989–1997), MP (1997–1999). (72) — died 2026-12-02&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Thomas_Burgener"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.bluewin.ch/en/news/former-national-council-member-and-lung-league-president-burgener-has-died-li.3696328"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-02</category>
+      <category>wiki_edit:2026-12-03T15:46:10Z</category>
+      <category>first_seen:2026-12-03T16:02:57Z</category>
+    </item>
+    <item>
+      <title>Oleksandr Melnyk</title>
+      <link>https://en.wikipedia.org/wiki/Oleksandr_Melnyk_%28musician%29</link>
+      <guid isPermaLink="false">slug:oleksandr-melnyk|2026-12-02</guid>
+      <pubDate>Thu, 03 Dec 2026 16:02:57 +0000</pubDate>
+      <description>Ukrainian musician and pedagogue, Honoured Artist of Ukraine (2008), airstrike. (80) — died 2026-12-02&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Oleksandr_Melnyk_%28musician%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://hromadske.ua/kyyiv/275406-unaslidok-ataky-rf-na-kyyiv-zahynuv-kontrabasyst-natsionalnoyi-opery-teatr-pryzupynyv-robotu"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-02</category>
+      <category>wiki_edit:2026-12-03T15:46:10Z</category>
+      <category>first_seen:2026-12-03T16:02:57Z</category>
+    </item>
     <item>
       <title>Galina Lezina</title>
       <link>https://en.wikipedia.org/wiki/Galina_Lezina</link>
