@@ -11,15 +11,15 @@ from zoneinfo import ZoneInfo
 # Wikimedia API policy: identifiable User-Agent; override via env if needed.
 USER_AGENT = os.environ.get(
     "NEKFROFEED_USER_AGENT",
-    "NekloFeed/1.0 (https://cmahnke.github.io/nekrofeed/; User:CMahnke)",
+    "NekloFeed/1.0 (https://nekrofeed-2b0e74.pages.gwdg.de/; User:CMahnke)",
 )
 FEED_TITLE = "Nekrofeed – latest notable deaths (Wikipedia)"
 FEED_DESCRIPTION = (
     "Notable deaths aggregated from German and English Wikipedia Nekrolog pages, "
     "deduplicated via Wikidata QID."
 )
-# Committed feed self-URL (GitHub Pages serves docs/ at the site root).
-FEED_SELF_URL = "https://cmahnke.github.io/nekrofeed/feed.xml"
+# Committed feed self-URL (GitLab Pages unique domain serves docs/ at the root).
+FEED_SELF_URL = "https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml"
 
 # --- Timezone: "current month" is defined in Berlin --------------------------
 TZ = ZoneInfo("Europe/Berlin")

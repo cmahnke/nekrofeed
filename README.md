@@ -5,8 +5,8 @@
 Aggregator for notable deaths from Wikipedia's Nekrolog lists (German + English),
 deduplicated via Wikidata QID, published as a single RSS 2.0 feed.
 
-- Live site: [https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/](https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/)
-- RSS feed: [https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/feed.xml](https://cmahnke.pages.gitlab.gwdg.de/nekrofeed/feed.xml)
+- Live site: [https://nekrofeed-2b0e74.pages.gwdg.de/](https://nekrofeed-2b0e74.pages.gwdg.de/)
+- RSS feed: [https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml](https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml)
 
 ## Sources
 
