@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>nekrofeed</title>
 <meta name="description" content="Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.">
-<link rel="alternate" type="application/rss+xml" title="nekrofeed" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="nekrofeed" href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml">
   <style>
 :root {
   --bg: #070605;
@@ -164,7 +164,7 @@ footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 0.5re
   <header>
   <img class="logo" src="logo.jpg" alt="Nekrofeed — death-metal wordmark over a pile of skulls" width="1200" height="670" loading="eager">
   <h1>nekrofeed</h1>
-<p class="actions"><a class="subscribe" href="feed.xml" aria-label="Subscribe to the nekrofeed RSS feed">
+<p class="actions"><a class="subscribe" href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" aria-label="Subscribe to the nekrofeed RSS feed">
 <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="3" fill="currentColor" opacity="0.25"/><path d="M3 8.5a4.5 4.5 0 0 1 4.5 4.5H5.5a2.5 2.5 0 0 0-2.5-2.5z" fill="currentColor"/><path d="M3 4.5a8.5 8.5 0 0 1 8.5 8.5h-2a6.5 6.5 0 0 0-6.5-6.5z" fill="currentColor"/><circle cx="4" cy="12" r="1.5" fill="currentColor"/></svg>
 Subscribe (RSS)</a><button type="button" class="copy" id="copyFeed" aria-label="Copy the RSS feed URL to clipboard">
 <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>
@@ -179,6 +179,7 @@ deduplicated via Wikidata QID.</p>
 <script>
 "use strict";
 const FEED_URL = "feed.xml";
+const FEED_CANONICAL_URL = "https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml";
 
 function textOf(doc, item, tag) {
   const el = item.querySelector(tag);
@@ -274,7 +275,7 @@ function initCopyButton() {
   const btn = document.getElementById("copyFeed");
   if (!btn) return;
   btn.addEventListener("click", async () => {
-    const feedAbsoluteUrl = new URL(FEED_URL, window.location.href).href;
+    const feedAbsoluteUrl = FEED_CANONICAL_URL;
     try {
       await navigator.clipboard.writeText(feedAbsoluteUrl);
     } catch (e) {
@@ -298,7 +299,7 @@ function initCopyButton() {
 document.addEventListener("DOMContentLoaded", initCopyButton);
 </script>
 <footer>
-<p><a class="subscribe" href="feed.xml" aria-label="Subscribe to the nekrofeed RSS feed">
+<p><a class="subscribe" href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" aria-label="Subscribe to the nekrofeed RSS feed">
 <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="3" fill="currentColor" opacity="0.25"/><path d="M3 8.5a4.5 4.5 0 0 1 4.5 4.5H5.5a2.5 2.5 0 0 0-2.5-2.5z" fill="currentColor"/><path d="M3 4.5a8.5 8.5 0 0 1 8.5 8.5h-2a6.5 6.5 0 0 0-6.5-6.5z" fill="currentColor"/><circle cx="4" cy="12" r="1.5" fill="currentColor"/></svg>
 Subscribe (RSS)</a></p>
 <p>Content: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>.
