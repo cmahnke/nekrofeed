@@ -1,10 +1,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Nekrofeed – latest notable deaths (Wikipedia)</title>
-    <link>https://cmahnke.github.io/nekrofeed/feed.xml</link>
+    <link>https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml</link>
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
-    <atom:link href="https://cmahnke.github.io/nekrofeed/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Thu, 03 Dec 2026 08:33:03 +0000</lastBuildDate>
     <item>
       <title>Soheila Jolodarzadeh</title>
