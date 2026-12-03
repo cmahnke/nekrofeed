@@ -5,7 +5,18 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 08:33:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:16:55 +0000</lastBuildDate>
+    <item>
+      <title>Kamalendu Deb Krori</title>
+      <link>https://en.wikipedia.org/wiki/Kamalendu_Deb_Krori</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q100941165</guid>
+      <pubDate>Thu, 03 Dec 2026 10:16:55 +0000</pubDate>
+      <description>Indian theoretical physicist and academic administrator, principal of Cotton University (1987–1991). (96) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kamalendu_Deb_Krori"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.nktv.in/veteran-theoretical-physicist-and-former-cotton-college-principal-prof-dr-kamalendu-dev-krori-passes-away/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-03T10:09:27Z</category>
+      <category>first_seen:2026-12-03T10:16:55Z</category>
+    </item>
     <item>
       <title>Soheila Jolodarzadeh</title>
       <link>https://en.wikipedia.org/wiki/Soheila_Jolodarzadeh</link>
