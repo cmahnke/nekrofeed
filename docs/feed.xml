@@ -5,7 +5,40 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:16:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:15:29 +0000</lastBuildDate>
+    <item>
+      <title>Galina Lezina</title>
+      <link>https://en.wikipedia.org/wiki/Galina_Lezina</link>
+      <guid isPermaLink="false">slug:galina-lezina|2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:29 +0000</pubDate>
+      <description>Russian musician (Kombinaciya). (death announced on this date) (66) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Galina_Lezina"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.rbc.ru/rbcfreenews/6b111dad9deafedd1462e664"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-03T12:01:23Z</category>
+      <category>first_seen:2026-12-03T12:15:29Z</category>
+    </item>
+    <item>
+      <title>Ferenc Glatz</title>
+      <link>https://en.wikipedia.org/wiki/Ferenc_Glatz</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q376720</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:29 +0000</pubDate>
+      <description>Hungarian historian, minister of education (1989–1990) and president of the Hungarian Academy of Sciences (1996–2002). (death announced on this date) (85) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ferenc_Glatz"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-03T12:01:23Z</category>
+      <category>first_seen:2026-12-03T12:15:29Z</category>
+    </item>
+    <item>
+      <title>Mitsuo Tsukahara</title>
+      <link>https://en.wikipedia.org/wiki/Mitsuo_Tsukahara</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q439417</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:29 +0000</pubDate>
+      <description>Japanese gymnast, five-time Olympic champion (1968, 1972, 1976). (78) — died 2026-12-01&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Mitsuo_Tsukahara"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.chunichi.co.jp/article/1348519"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-01</category>
+      <category>wiki_edit:2026-12-03T12:01:23Z</category>
+      <category>first_seen:2026-12-03T12:15:29Z</category>
+    </item>
     <item>
       <title>Kamalendu Deb Krori</title>
       <link>https://en.wikipedia.org/wiki/Kamalendu_Deb_Krori</link>
@@ -90,7 +123,7 @@
       <link>https://en.wikipedia.org/wiki/Jir%C5%8D_Tsunoda</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q11272388</guid>
       <pubDate>Thu, 03 Dec 2026 08:33:03 +0000</pubDate>
-      <description>Japanese manga artist. (90) — died 2026-12-02&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jir%C5%8D_Tsunoda"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.sponichi.co.jp/entertainment/news/2026/12/03/articles/20261203s000413H4074000c.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Japanese manga artist (Karate Master). (90) — died 2026-12-02&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jir%C5%8D_Tsunoda"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.sponichi.co.jp/entertainment/news/2026/12/03/articles/20261203s000413H4074000c.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-02</category>
       <category>wiki_edit:2026-12-03T08:09:22Z</category>
