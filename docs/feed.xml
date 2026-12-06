@@ -5,7 +5,62 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 21:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:11:33 +0000</lastBuildDate>
+    <item>
+      <title>Jack Hiatt</title>
+      <link>https://en.wikipedia.org/wiki/Jack_Hiatt</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6113075</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:33 +0000</pubDate>
+      <description>American baseball player (San Francisco Giants, Houston Astros). (death announced on this date) (84) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jack_Hiatt"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.thebiglead.com/jack-hiatt-cause-of-death-giants-angels-expos-cubs-astros-mlb/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-06T02:26:49Z</category>
+      <category>first_seen:2026-12-06T03:11:33Z</category>
+    </item>
+    <item>
+      <title>Donald Meichenbaum</title>
+      <link>https://en.wikipedia.org/wiki/Donald_Meichenbaum</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1240150</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:33 +0000</pubDate>
+      <description>American psychologist. (86) — died 2026-12-04&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Donald_Meichenbaum"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.dignitymemorial.com/obituaries/east-amherst-ny/donald-meichenbaum-13160672"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-04</category>
+      <category>wiki_edit:2026-12-06T02:26:49Z</category>
+      <category>first_seen:2026-12-06T03:11:33Z</category>
+    </item>
+    <item>
+      <title>Marina Matulović-Dropulić</title>
+      <link>https://en.wikipedia.org/wiki/Marina_Matulovi%C4%87-Dropuli%C4%87</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1252537</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:33 +0000</pubDate>
+      <description>Croatian politician, mayor of Zagreb (1996–2000) and minister of construction and spatial planning (1995–1996, 2003–2010). (84) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Marina_Matulovi%C4%87-Dropuli%C4%87"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.jutarnji.hr/vijesti/zagreb/oprostaj-marina-matulovic-dropulic-naslijede-zagreba-domovinski-most-univerzijada-15771711"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-06T02:26:49Z</category>
+      <category>first_seen:2026-12-06T03:11:33Z</category>
+    </item>
+    <item>
+      <title>Johann Dieckmann</title>
+      <link>https://de.wikipedia.org/wiki/Johann_Dieckmann</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q137150910</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:33 +0000</pubDate>
+      <description>deutscher Soziologe (99) — died 2026-12-02&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Johann_Dieckmann"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://trauer-anzeigen.de/traueranzeige/johann-dieckmann"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-02</category>
+      <category>wiki_edit:2026-12-05T20:14:52Z</category>
+      <category>first_seen:2026-12-06T03:11:33Z</category>
+    </item>
+    <item>
+      <title>Raúl Perrone</title>
+      <link>https://en.wikipedia.org/wiki/Ra%C3%BAl_Perrone</link>
+      <guid isPermaLink="false">slug:raul-perrone|2026-12-01</guid>
+      <pubDate>Sun, 06 Dec 2026 03:11:33 +0000</pubDate>
+      <description>Argentinian actor. (74) — died 2026-12-01&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ra%C3%BAl_Perrone"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.cinematropical.com/cinema-tropical/ral-perrone-fiercely-independent-argentine-filmmaker-dies-at-74"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-01</category>
+      <category>wiki_edit:2026-12-06T02:26:49Z</category>
+      <category>first_seen:2026-12-06T03:11:33Z</category>
+    </item>
     <item>
       <title>Vavá</title>
       <link>https://en.wikipedia.org/wiki/Vav%C3%A1_%28footballer%2C_born_1929%29</link>
@@ -101,7 +156,7 @@
       <link>https://en.wikipedia.org/wiki/Hannes_Heer</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q87652</guid>
       <pubDate>Sat, 05 Dec 2026 21:51:33 +0000</pubDate>
-      <description>German historian (Wehrmacht exhibition). (death announced on this date) (85) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hannes_Heer"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.deutschlandfunkkultur.de/historiker-und-kurator-der-wehrmachts-ausstellung-hannes-heer-gestorben-100.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>German historian (Wehrmacht exhibition). (85) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hannes_Heer"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.deutschlandfunkkultur.de/historiker-und-kurator-der-wehrmachts-ausstellung-hannes-heer-gestorben-100.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-05</category>
       <category>wiki_edit:2026-12-05T21:51:14Z</category>
@@ -252,17 +307,6 @@
       <category>first_seen:2026-12-05T13:15:10Z</category>
     </item>
     <item>
-      <title>Johann Dieckmann</title>
-      <link>https://de.wikipedia.org/wiki/Johann_Dieckmann</link>
-      <guid isPermaLink="false">slug:johann-dieckmann|2026-12-02</guid>
-      <pubDate>Sat, 05 Dec 2026 13:15:10 +0000</pubDate>
-      <description>deutscher Soziologe (99) — died 2026-12-02&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Johann_Dieckmann"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://trauer-anzeigen.de/traueranzeige/johann-dieckmann"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
-      <category>source:de</category>
-      <category>death_date:2026-12-02</category>
-      <category>wiki_edit:2026-12-05T10:29:07Z</category>
-      <category>first_seen:2026-12-05T13:15:10Z</category>
-    </item>
-    <item>
       <title>Ferenc Glatz</title>
       <link>https://de.wikipedia.org/wiki/Ferenc_Glatz</link>
       <guid isPermaLink="false">slug:ferenc-glatz|2026-12-02</guid>
@@ -279,6 +323,17 @@
       <guid isPermaLink="false">slug:else-schnabel|2026-12-02</guid>
       <pubDate>Sat, 05 Dec 2026 13:15:10 +0000</pubDate>
       <description>deutsche Kulturmäzenin (90) — died 2026-12-02&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Else_Schnabel"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.ndr.de/kultur/gesellschaft/praegte-die-kultur-in-hamburg-maezenin-else-schnabel-ist-tot,nachruf-schnabel-100.html"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-02</category>
+      <category>wiki_edit:2026-12-05T10:29:07Z</category>
+      <category>first_seen:2026-12-05T13:15:10Z</category>
+    </item>
+    <item>
+      <title>Johann Dieckmann</title>
+      <link>https://de.wikipedia.org/wiki/Johann_Dieckmann</link>
+      <guid isPermaLink="false">slug:johann-dieckmann|2026-12-02</guid>
+      <pubDate>Sat, 05 Dec 2026 13:15:10 +0000</pubDate>
+      <description>deutscher Soziologe (99) — died 2026-12-02&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Johann_Dieckmann"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://trauer-anzeigen.de/traueranzeige/johann-dieckmann"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
       <category>source:de</category>
       <category>death_date:2026-12-02</category>
       <category>wiki_edit:2026-12-05T10:29:07Z</category>
