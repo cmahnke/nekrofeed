@@ -1,22 +1,242 @@
 [
   {
+    "key": "qid:Q1575007",
+    "qid": "Q1575007",
+    "death_date": "2026-12-06",
+    "name_de": "Stefan Regmunt",
+    "name_en": "",
+    "occupation_de": "polnischer Bischof",
+    "occupation_en": "",
+    "age_de": "75",
+    "age_en": "",
+    "url_de": "https://de.wikipedia.org/wiki/Stefan_Regmunt",
+    "url_en": "",
+    "ref_de": "https://www.rmf24.pl/fakty/polska/news-bp-stefan-regmunt-nie-zyje-kilka-lat-temu-otrzymal-kare-z-wa,nIdn,1029159",
+    "ref_en": "",
+    "sources": "[\"de\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:43:54Z"
+  },
+  {
+    "key": "qid:Q27947676",
+    "qid": "Q27947676",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Akula Satyanarayana",
+    "occupation_de": "",
+    "occupation_en": "Indian politician, Andhra Pradesh MLA (2014–2019).",
+    "age_de": "",
+    "age_en": "62",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Akula_Satyanarayana",
+    "ref_de": "",
+    "ref_en": "https://www.thehindu.com/news/national/andhra-pradesh/former-rajamahendravaram-city-mla-dr-akula-satyanarayana-passes-away-at-62/article71784100.ece",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q4725787",
+    "qid": "Q4725787",
+    "death_date": "2026-12-06",
+    "name_de": "Alice Cook",
+    "name_en": "Alice Cook",
+    "occupation_de": "US-amerikanische Eiskunstläuferin",
+    "occupation_en": "American Olympic figure skater (1976), complications from amyotrophic lateral sclerosis.",
+    "age_de": "71",
+    "age_en": "71",
+    "url_de": "https://de.wikipedia.org/wiki/Alice_Cook_%28Eiskunstl%C3%A4uferin%29",
+    "url_en": "https://en.wikipedia.org/wiki/Alice_Cook_%28figure_skater%29",
+    "ref_de": "https://www.bostonglobe.com/2026/12/06/sports/alice-cook-wbz-reporter-dies/",
+    "ref_en": "https://www.bostonglobe.com/2026/12/06/sports/alice-cook-wbz-reporter-dies/",
+    "sources": "[\"de\", \"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:43:54Z"
+  },
+  {
+    "key": "qid:Q125517185",
+    "qid": "Q125517185",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Frehiwot Gesese",
+    "occupation_de": "",
+    "occupation_en": "Ethiopian steeplechase runner.",
+    "age_de": "",
+    "age_en": "20",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Frehiwot_Gesese",
+    "ref_de": "",
+    "ref_en": "https://fidelpost.com/rising-ethiopian-steeplechase-star-frehiwot-gesese-dies-suddenly-at-20/",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q6172177",
+    "qid": "Q6172177",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Jeanne Pruett",
+    "occupation_de": "",
+    "occupation_en": "American singer-songwriter (\"Satin Sheets\"), complications from dementia.",
+    "age_de": "",
+    "age_en": "91",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Jeanne_Pruett",
+    "ref_de": "",
+    "ref_en": "https://themusicuniverse.com/grand-ole-opry-member-jeanne-pruett-dies-at-91/",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q1346874",
+    "qid": "Q1346874",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Kevin Godley",
+    "occupation_de": "",
+    "occupation_en": "English singer-songwriter, drummer (10cc, Godley & Creme) and music video director. (death announced on this date)",
+    "age_de": "",
+    "age_en": "81",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Kevin_Godley",
+    "ref_de": "",
+    "ref_en": "https://www.loudersound.com/bands-artists/ex-10cc-godley-and-creme-man-kevin-godley-dead-at-81",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q20675822",
+    "qid": "Q20675822",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Pat Ahern",
+    "occupation_de": "",
+    "occupation_en": "Irish Catholic priest, musician and music director, founder of Siamsa Tíre.",
+    "age_de": "",
+    "age_en": "94",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Pat_Ahern_%28director%29",
+    "ref_de": "",
+    "ref_en": "https://www.radiokerry.ie/news/tributes-pour-in-for-siamsa-tire-founder-fr-pat-ahern-509433",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q2448691",
+    "qid": "Q2448691",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Paulinho",
+    "occupation_de": "",
+    "occupation_en": "Brazilian footballer (XV de Piracicaba, Vasco da Gama), complications after femur surgery.",
+    "age_de": "",
+    "age_en": "68",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Paulinho_%28footballer%2C_born_1958%29",
+    "ref_de": "",
+    "ref_en": "https://www.futebolinterior.com.br/luto-artilheiro-brasileiro-1978-morre/",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q2661178",
+    "qid": "Q2661178",
+    "death_date": "2026-12-06",
+    "name_de": "",
+    "name_en": "Robert Nouzaret",
+    "occupation_de": "",
+    "occupation_en": "French football player (Lyon) and manager (Montpellier, Ivory Coast national team).",
+    "age_de": "",
+    "age_en": "83",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Robert_Nouzaret",
+    "ref_de": "",
+    "ref_en": "https://www.tufutbolero.com/en/news/robert-nouzaret-ex-lyon-player-and-coach-dies-aged-83-5aea8f",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q91870981",
+    "qid": "Q91870981",
+    "death_date": "2026-12-05",
+    "name_de": "",
+    "name_en": "Phillip Maloof",
+    "occupation_de": "",
+    "occupation_en": "American businessman and politician, member of the New Mexico Senate (1994–2001), pancreatic cancer.",
+    "age_de": "",
+    "age_en": "59",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Phillip_Maloof",
+    "ref_de": "",
+    "ref_en": "https://neon.reviewjournal.com/kats/member-of-famed-las-vegas-sports-hospitality-family-dies-at-59-3347375/",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
+    "key": "qid:Q5395661",
+    "qid": "Q5395661",
+    "death_date": "2026-12-03",
+    "name_de": "",
+    "name_en": "Kaija Juurikkala",
+    "occupation_de": "",
+    "occupation_en": "Finnish film and television director (Enkeleitä ja pikkupiruja).",
+    "age_de": "",
+    "age_en": "67",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/Kaija_Juurikkala",
+    "ref_de": "",
+    "ref_en": "https://www.is.fi/kotimaa/art-2000012460884.html",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-06T21:48:27Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-06T21:42:03Z"
+  },
+  {
     "key": "qid:Q142394330",
     "qid": "Q142394330",
     "death_date": "2026-12-06",
     "name_de": "",
     "name_en": "Nafez Sabih",
     "occupation_de": "",
-    "occupation_en": "Nafez Sabih, Palestinian militant, commander of the Al-Qassam Brigades (since 2026), airstrike. (death announced on this date)",
+    "occupation_en": "Palestinian militant, commander of the Al-Qassam Brigades (since 2026), airstrike.",
     "age_de": "",
-    "age_en": "",
+    "age_en": "53",
     "url_de": "",
     "url_en": "https://en.wikipedia.org/wiki/Nafez_Sabih",
     "ref_de": "",
     "ref_en": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -35,8 +255,8 @@
     "ref_en": "https://www.spettacolo.eu/morto-regista-kevin-connor/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -55,8 +275,8 @@
     "ref_en": "https://jazzizdiscovery.com/paul-mccandless-woodwind-innovator-and-oregon-co-founder-dies-at-79/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -75,8 +295,8 @@
     "ref_en": "https://www.lanacion.com.ar/politica/murio-el-exministro-de-ciencia-y-tecnologia-roberto-salvarezza-a-los-74-anos-nid05122026/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -95,8 +315,8 @@
     "ref_en": "https://24.hu/belfold/2026/12/06/meghalt-pocs-tamas-botanikus-tanzania/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -115,8 +335,8 @@
     "ref_en": "https://24.hu/tudomany/2026/12/06/borhidi-attila-elhunyt/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -126,7 +346,7 @@
     "name_de": "",
     "name_en": "Jacky Jie Cai Liang",
     "occupation_de": "",
-    "occupation_en": "Chinese chef, head injuries from an attack.",
+    "occupation_en": "Chinese chef, beating.",
     "age_de": "",
     "age_en": "42",
     "url_de": "",
@@ -135,28 +355,28 @@
     "ref_en": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
     "key": "qid:Q432822",
     "qid": "Q432822",
     "death_date": "2026-12-04",
-    "name_de": "",
+    "name_de": "La Monte Young",
     "name_en": "La Monte Young",
-    "occupation_de": "",
+    "occupation_de": "US-amerikanischer Musiker",
     "occupation_en": "American composer (Trio for Strings, Compositions 1960, The Well-Tuned Piano).",
-    "age_de": "",
+    "age_de": "91",
     "age_en": "91",
-    "url_de": "",
+    "url_de": "https://de.wikipedia.org/wiki/La_Monte_Young",
     "url_en": "https://en.wikipedia.org/wiki/La_Monte_Young",
-    "ref_de": "",
+    "ref_de": "https://rumoremag.com/2026/12/06/la-monte-young-morto-rip-minimalismo/",
     "ref_en": "https://rumoremag.com/2026/12/06/la-monte-young-morto-rip-minimalismo/",
-    "sources": "[\"en\"]",
+    "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -175,8 +395,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T11:25:44Z"
   },
   {
@@ -195,8 +415,8 @@
     "ref_en": "https://www.nusabali.com/berita/237917/mantan-gubernur-bali-dewa-made-beratha-tutup-usia-keluarga-kenang-sosok-sederhana-dan-penuh-teladan",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -215,8 +435,8 @@
     "ref_en": "https://www.batimes.com.ar/news/argentina/hugo-curto-one-of-the-last-barons-of-conurbano-dies-aged-88.phtml",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -235,8 +455,8 @@
     "ref_en": "https://www.cinematropical.com/cinema-tropical/ral-perrone-fiercely-independent-argentine-filmmaker-dies-at-74",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T13:18:58Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T12:59:17Z"
   },
   {
@@ -255,8 +475,8 @@
     "ref_en": "https://www.thebiglead.com/jack-hiatt-cause-of-death-giants-angels-expos-cubs-astros-mlb/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T03:11:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T02:26:49Z"
   },
   {
@@ -275,8 +495,8 @@
     "ref_en": "https://www.dignitymemorial.com/obituaries/east-amherst-ny/donald-meichenbaum-13160672",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-06T03:11:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T02:26:49Z"
   },
   {
@@ -295,8 +515,8 @@
     "ref_en": "https://www.jutarnji.hr/vijesti/zagreb/oprostaj-marina-matulovic-dropulic-naslijede-zagreba-domovinski-most-univerzijada-15771711",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-06T03:11:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-06T02:26:49Z"
   },
   {
@@ -315,8 +535,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-06T03:11:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -355,8 +575,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -375,8 +595,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -395,8 +615,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -415,8 +635,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -435,8 +655,8 @@
     "ref_en": "https://www.blesk.cz/clanek/zpravy-pribehy/854251/zemrela-legenda-ceskeho-black-metalu-odesel-big-boss-do-nebe-nebo-do-pekla.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -455,8 +675,8 @@
     "ref_en": "https://www.deutschlandfunkkultur.de/historiker-und-kurator-der-wehrmachts-ausstellung-hannes-heer-gestorben-100.html",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -475,8 +695,8 @@
     "ref_en": "https://www.fanpage.it/cultura/morto-ice-one-il-pioniere-del-rap-romano-che-produsse-odio-pieno-e-quelli-che-benpensano/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -495,8 +715,8 @@
     "ref_en": "https://www.yna.co.kr/view/AKR20261205054400005",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -515,28 +735,28 @@
     "ref_en": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
     "key": "qid:Q1400551",
     "qid": "Q1400551",
     "death_date": "2026-12-05",
-    "name_de": "Nidal Malik Hasan",
+    "name_de": "Nidal Hasan",
     "name_en": "Nidal Hasan",
     "occupation_de": "US-amerikanischer Militärpsychiater und Amokläufer",
     "occupation_en": "American mass murderer (2009 Fort Hood shooting), execution by firing squad.",
     "age_de": "56",
     "age_en": "56",
-    "url_de": "https://de.wikipedia.org/wiki/Nidal_Malik_Hasan",
+    "url_de": "https://de.wikipedia.org/wiki/Nidal_Hasan",
     "url_en": "https://en.wikipedia.org/wiki/Nidal_Hasan",
     "ref_de": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053",
     "ref_en": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -555,8 +775,8 @@
     "ref_en": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/vava-idolo-do-atletico-mg-morre-aos-97-anos/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -575,8 +795,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -595,8 +815,8 @@
     "ref_en": "https://variety.com/2026/music/news/laurence-rosenthal-dead-the-miracle-worker-composer-1236966589/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -615,8 +835,8 @@
     "ref_en": "https://nieuws.nl/entertainment/schrijfster-margriet-de-moor-85-overleden",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T21:51:14Z"
   },
   {
@@ -635,8 +855,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T21:51:33Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T20:14:52Z"
   },
   {
@@ -655,8 +875,8 @@
     "ref_en": "https://www.urdupoint.com/en/pakistan/former-supreme-court-judge-justice-r-shakir-2304830.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -666,17 +886,17 @@
     "name_de": "",
     "name_en": "Rafiq Al-Natsheh",
     "occupation_de": "",
-    "occupation_en": "–92, Palestinian politician, minister of labor (1998–2002) and agriculture (2002–2003), speaker of the Legislative Council (2003–2004).",
+    "occupation_en": "Palestinian politician, minister of labor (1998–2002) and agriculture (2002–2003), speaker of the Legislative Council (2003–2004).",
     "age_de": "",
-    "age_en": "91",
+    "age_en": "92",
     "url_de": "",
     "url_en": "https://en.wikipedia.org/wiki/Rafiq_Al-Natsheh",
     "ref_de": "",
     "ref_en": "https://english.wafa.ps/Pages/Details/177583",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -695,8 +915,8 @@
     "ref_en": "https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -735,8 +955,8 @@
     "ref_en": "https://www.avisa-st.no/nyheter/n/M53JjK/arne-l-haugen-er-doed",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -755,8 +975,8 @@
     "ref_en": "https://www.ajc.com/politics/2026/12/former-georgia-attorney-general-bowers-dies/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -775,8 +995,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T10:29:07Z"
   },
   {
@@ -795,8 +1015,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T10:29:07Z"
   },
   {
@@ -815,8 +1035,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T10:29:07Z"
   },
   {
@@ -855,8 +1075,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T10:29:07Z"
   },
   {
@@ -875,8 +1095,8 @@
     "ref_en": "https://poznan.tvp.pl/96808487/nie-zyje-alfons-tomke-najstarszy-polak-mial-108-lat-wielkopolska-zakrzewo",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -895,8 +1115,8 @@
     "ref_en": "https://www.biology.ox.ac.uk/article/in-memory-professor-chris-perrins",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T10:29:07Z"
   },
   {
@@ -915,8 +1135,8 @@
     "ref_en": "https://www.thetimes.com/comment/register/article/births-marriages-and-deaths-december-5-2026-rrcfqtrb0",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T13:15:10Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T12:42:01Z"
   },
   {
@@ -935,8 +1155,8 @@
     "ref_en": "https://www.omroepbrabant.nl/nieuws/6037254/henk-van-der-vliet-98-overleden-de-oudste-componist-van-nederland",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-05T02:24:51Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T01:46:54Z"
   },
   {
@@ -955,8 +1175,8 @@
     "ref_en": "https://www.tz.de/stars/esc-legende-ralph-siegel-ist-tot-zr-94624117.html",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T02:24:51Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T01:46:54Z"
   },
   {
@@ -995,8 +1215,8 @@
     "ref_en": "https://www.ilmamilio.it/wp/2026/12/ariccia-addio-a-kirk-morris-lattore-che-interpreto-maciste-ed-ercole/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T02:24:51Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T01:46:54Z"
   },
   {
@@ -1015,8 +1235,8 @@
     "ref_en": "https://www.hot-news.it/portal/news/26641-ciclismo-lutto-morto-rafael-infantino-clasico-rcn-2011",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-05T02:24:51Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-05T01:46:54Z"
   },
   {
@@ -1035,8 +1255,8 @@
     "ref_en": "https://ewarszawa.pl/news-news-6984-nie_zyje_kazimierz_kaczor_polacy_pokochali_go_jako_jana_serce",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1055,8 +1275,8 @@
     "ref_en": "https://www.chinanews.com.cn/gn/2026/12-04/10742978.shtml",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1075,8 +1295,8 @@
     "ref_en": "https://www.lgcplus.com/politics/governance-and-structure/tributes-to-titan-of-local-government-04-12-2026/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1095,8 +1315,8 @@
     "ref_en": "https://www.svt.se/kultur/filmfotografen-jorgen-persson-ar-dod",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1135,8 +1355,8 @@
     "ref_en": "https://equestrianlife.com.au/articles/vale-jeff-mcvean/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1155,8 +1375,8 @@
     "ref_en": "https://www.bbc.co.uk/news/articles/cvp8602n58rgo",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T18:59:14Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T17:52:54Z"
   },
   {
@@ -1195,8 +1415,8 @@
     "ref_en": "https://www.telegraphindia.com/west-bengal/madan-mitra-dies-of-heart-attack-at-72/cid/2192708",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1215,8 +1435,8 @@
     "ref_en": "https://theindianpractitioner.com/padma-bhushan-dr-praful-b-desai-pioneer-of-surgical-oncology-in-india-passes-away/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1235,8 +1455,8 @@
     "ref_en": "https://www.independentarabia.com/node/664378/ثقافة/وفاة-ابن-عقيل-الظاهري-أحد-أبرز-موسوعيي-الثقافة-السعودية",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1255,8 +1475,8 @@
     "ref_en": "https://www.trentinotv.it/news_dettaglio.php?id=19878756",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1275,8 +1495,8 @@
     "ref_en": "https://www.afp.com/en/legendary-cuban-boxing-trainer-alcides-sagarra-dead-90-official",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1295,8 +1515,8 @@
     "ref_en": "https://actucameroun.com/2026/12/03/necrologie-le-journaliste-et-realisateur-camerounais-blaise-ndjehoya-sest-eteint/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1315,8 +1535,8 @@
     "ref_en": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_179634832164307",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1335,8 +1555,8 @@
     "ref_en": "https://www.edp24.co.uk/news/26788056.bbc-radio-presenter-keith-skues-lived-norfolk-dies/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1355,8 +1575,8 @@
     "ref_en": "https://www.nicematin.com/societe/politique/info-var-matin-l-ex-senateur-varois-michel-bonnus-est-mort-a-l-age-de-61-ans-10771163",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1375,8 +1595,8 @@
     "ref_en": "https://www.citybiz.co/article/941709/peter-b-krauser-former-maryland-chief-appellate-judge-and-democratic-party-chairman-dies-at-79/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1395,8 +1615,8 @@
     "ref_en": "https://web.archive.org/web/20261204062817/https://www.abc.net.au/news/2026-12-04/former-sa-premier-rob-kerin-dies/107463882",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1415,8 +1635,8 @@
     "ref_en": "https://www.muslimnetwork.tv/yusuf-ziya-kavakci-renowned-turkish-islamic-scholar-dies-at-88/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1435,8 +1655,28 @@
     "ref_en": "https://www.cna.com.tw/news/acul/202612020303.aspx",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
+    "wiki_edit_at": "2026-12-04T09:25:41Z"
+  },
+  {
+    "key": "qid:Q16146154",
+    "qid": "Q16146154",
+    "death_date": "2026-12-02",
+    "name_de": "",
+    "name_en": "César Acevedo",
+    "occupation_de": "",
+    "occupation_en": "Salvadoran football player (FAS, national team) and manager (Once Lobos).",
+    "age_de": "",
+    "age_en": "73",
+    "url_de": "",
+    "url_en": "https://en.wikipedia.org/wiki/C%C3%A9sar_Acevedo",
+    "ref_de": "",
+    "ref_en": "https://www.laprensagrafica.com/deportes/murio-cesar-piscuchita-acevedo-20261203-0010.html",
+    "sources": "[\"en\"]",
+    "first_seen": "2026-12-04T09:38:06Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1455,8 +1695,8 @@
     "ref_en": "https://www.lavoixdunord.fr/1760184/article/2026-12-02/l-ancien-joueur-du-rc-lens-daniel-krawczyk-est-decede",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1475,8 +1715,8 @@
     "ref_en": "https://www.catholicyyc.ca/blog/in-memoriam-bishop-eugene-j-cooney",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1495,8 +1735,8 @@
     "ref_en": "https://www.laola1.com/en/editorial-tree/football/bundesliga/news/heinz-russ-dead/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T07:07:37Z"
   },
   {
@@ -1515,8 +1755,8 @@
     "ref_en": "https://hromadske.ua/kyyiv/275406-unaslidok-ataky-rf-na-kyyiv-zahynuv-kontrabasyst-natsionalnoyi-opery-teatr-pryzupynyv-robotu",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1535,8 +1775,8 @@
     "ref_en": "https://www.rionegro.com.ar/deportes/muerte-de-ramiro-de-bonis-asi-se-defendia-el-expiloto-de-la-actc-tras-ser-acusado-de-robo-en-2021-4823192/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1555,28 +1795,8 @@
     "ref_en": "https://www.artforum.com/news/ron-nagle-sculptor-of-tiny-tantalizing-ceramics-dies-at-87-1234765098/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
-    "wiki_edit_at": "2026-12-04T09:25:41Z"
-  },
-  {
-    "key": "qid:Q16146154",
-    "qid": "Q16146154",
-    "death_date": "2026-12-02",
-    "name_de": "",
-    "name_en": "Cesar Acevedo",
-    "occupation_de": "",
-    "occupation_en": "Salvadoran football player (FAS, national team) and manager (Once Lobos).",
-    "age_de": "",
-    "age_en": "73",
-    "url_de": "",
-    "url_en": "https://en.wikipedia.org/wiki/Cesar_Acevedo",
-    "ref_de": "",
-    "ref_en": "https://www.laprensagrafica.com/deportes/murio-cesar-piscuchita-acevedo-20261203-0010.html",
-    "sources": "[\"en\"]",
-    "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-04T09:38:06Z",
-    "updated": "2026-12-04T09:38:06Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1595,8 +1815,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T07:07:37Z"
   },
   {
@@ -1615,8 +1835,8 @@
     "ref_en": "",
     "sources": "[\"de\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T07:07:37Z"
   },
   {
@@ -1635,8 +1855,8 @@
     "ref_en": "https://nsknews.info/news/umer-izvestnyi-novosibirskii-restorator-denis-ivanov",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1655,8 +1875,8 @@
     "ref_en": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-s-first-black-mp-gordon-earle-dies-at-age-83-9.7445302",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1675,8 +1895,8 @@
     "ref_en": "https://www.nicholsonfunerals.com/obituaries/stephen-reber-sr",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-04T09:38:06Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-04T09:25:41Z"
   },
   {
@@ -1695,8 +1915,8 @@
     "ref_en": "https://timesofindia.indiatimes.com/city/mumbai/ex-bombay-high-court-judge-justice-s-c-dharmadhikari-is-no-more-funeral-on-friday/articleshow/136417626.cms",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T16:02:57Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T15:46:10Z"
   },
   {
@@ -1755,8 +1975,8 @@
     "ref_en": "https://btk.elte.hu/glatz-ferenctol-bucsuzunk",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T12:15:29Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T12:01:23Z"
   },
   {
@@ -1795,8 +2015,8 @@
     "ref_en": "https://www.chunichi.co.jp/article/1348519",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T12:15:29Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T12:01:23Z"
   },
   {
@@ -1815,8 +2035,8 @@
     "ref_en": "https://www.nktv.in/veteran-theoretical-physicist-and-former-cotton-college-principal-prof-dr-kamalendu-dev-krori-passes-away/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T10:16:55Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T10:09:27Z"
   },
   {
@@ -1835,8 +2055,8 @@
     "ref_en": "https://www.broadwayworld.com/bwwopera/article/French-Conductor-Alain-Lombard-Dies-at-86-20261202",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1855,8 +2075,8 @@
     "ref_en": "https://uchile.cl/noticias/248073/u-de-chile-lamenta-el-fallecimiento-de-la-filosofa-carla-cordua",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1875,8 +2095,8 @@
     "ref_en": "https://www.tmz.com/2026/12/02/chi-mcbride-dead/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1895,8 +2115,8 @@
     "ref_en": "https://www.racingpost.com/bloodstock/bloodstock-news/a-great-man-full-of-positivity-ex-england-cricketer-and-group-1-winning-breeder-david-brown-dies-aged-84-adAb15U62le2/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1915,8 +2135,8 @@
     "ref_en": "https://www.sponichi.co.jp/entertainment/news/2026/12/03/articles/20261203s000413H4074000c.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1935,8 +2155,8 @@
     "ref_en": "https://www.jfeed.com/news-israel/historian-moshe-zimmermann-dies-aged-82",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1955,8 +2175,8 @@
     "ref_en": "https://www.alaraby.co.uk/entertainment_media/وفاة-الممثلة-المصرية-ناهد-يسري-عن-79-عاماً",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1975,8 +2195,8 @@
     "ref_en": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/02/palhinha-idolo-do-sao-paulo-morre-em-acidente-de-carro-em-sp.ghtml",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -1995,8 +2215,8 @@
     "ref_en": "https://volgograd-trv.ru/news/obschestvo/118262-umer-jeks-deputat-volgogradskoj-obldumy-petr-nekrytyj.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2015,8 +2235,8 @@
     "ref_en": "https://variety.com/2026/tv/people-news/sherry-alberoni-dead-mouseketeer-1236963323/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2035,8 +2255,8 @@
     "ref_en": "https://rooziato.com/2026824188/soheila-jolodarzadeh-death-biography/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2055,8 +2275,8 @@
     "ref_en": "https://www.france24.com/en/france/20261202-pioneering-french-cardiac-surgeon-alain-carpentier-dies-at-93",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2075,8 +2295,8 @@
     "ref_en": "https://www.gtrk-vyatka.ru/vesti/society/123669-ushel-iz-zhizni-aleksandr-galickih.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2095,8 +2315,8 @@
     "ref_en": "https://www.olympedia.org/athletes/121870",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2115,8 +2335,8 @@
     "ref_en": "https://www.dignitymemorial.com/obituaries/north-miami-beach-fl/henry-azra-13156721",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2135,8 +2355,8 @@
     "ref_en": "https://www.hln.be/antwerpen/voormalig-vlaams-parlementslid-jan-penris-62-van-vlaams-belang-overleden-een-trouwe-strijdmakker-van-het-eerste-uur~a24faf8d/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2155,8 +2375,8 @@
     "ref_en": "https://www.nst.com.my/news/regional/2026/12/1590164/former-jempol-mp-lilah-yasin-dies-69",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2175,8 +2395,8 @@
     "ref_en": "https://ura.news/news/1053148982",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2195,8 +2415,8 @@
     "ref_en": "https://www.rollingstone.com/music/music-news/maceo-parker-james-brown-parliament-prince-dead-obituary-1234728758/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2215,8 +2435,8 @@
     "ref_en": "https://www.vikings.com/news/oscar-reed-mourn-former-running-back-community-leader",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2235,8 +2455,8 @@
     "ref_en": "https://www.theguardian.com/us-news/2026/dec/02/florida-execution-ricardo-gonzalez",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2255,8 +2475,8 @@
     "ref_en": "https://www.ctvnews.ca/atlantic/new-brunswick/article/atlantic-canadian-wrestling-legend-big-stephen-petitpas-dies-at-69/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T08:09:22Z"
   },
   {
@@ -2275,8 +2495,8 @@
     "ref_en": "https://www.bluewin.ch/en/news/former-national-council-member-and-lung-league-president-burgener-has-died-li.3696328",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-03T08:33:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": "2026-12-03T07:24:01Z"
   },
   {
@@ -2295,8 +2515,8 @@
     "ref_en": "https://kathmandupost.com/art-culture/2026/12/02/veteran-artist-ragini-upadhyay-dies",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2315,8 +2535,8 @@
     "ref_en": "https://mb.com.ph/2026/12/02/pinoy-rock-icon-dong-abay-passes-away-at-55",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2335,8 +2555,8 @@
     "ref_en": "https://www.monitor.co.ug/uganda/news/national/ugandan-music-icon-jose-chameleone-dies-at-47-days-before-milestone-concert-5691458",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2355,8 +2575,8 @@
     "ref_en": "https://www.rtbf.be/article/l-ancien-ministre-president-de-la-communaute-francaise-philippe-monfils-est-decede-11823974",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2375,8 +2595,8 @@
     "ref_en": "https://feng.ifeng.com/c/8yWWgjxKv5L",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2395,8 +2615,8 @@
     "ref_en": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-02T07:01:03Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2435,8 +2655,8 @@
     "ref_en": "http://borna.news/fa/news/2422223/فوزیه-مجد-پژوهشگر-موسیقی-نواحی-ایران-درگذشت",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:55:24Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2455,8 +2675,8 @@
     "ref_en": "https://newsable.asianetnews.com/india/bjp-lok-sabha-mp-and-former-judge-abhijit-gangopadhyay-dies-at-64-articleshow-okmqhq1",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2475,8 +2695,8 @@
     "ref_en": "https://www.businessoffashion.com/articles/news-analysis/colin-mcdowell-truth-telling-fashion-critic-has-died/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2495,8 +2715,8 @@
     "ref_en": "https://www.irishexaminer.com/lifestyle/people/arid-41944788.html",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2515,8 +2735,8 @@
     "ref_en": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2535,8 +2755,8 @@
     "ref_en": "https://en.apa.az/art/azerbaijani-singer-vagif-shikhaliyev-dies-539438",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2555,8 +2775,8 @@
     "ref_en": "https://rg.ru/2026/12/01/reg-dfo/na-sahaline-skonchalsia-osnovatel-nivhskoj-literatury-vladimir-sangi.html",
     "sources": "[\"de\", \"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   },
   {
@@ -2575,8 +2795,8 @@
     "ref_en": "https://dailysports.net/news/wabi-gomez-former-benin-national-team-head-coach-has-died/",
     "sources": "[\"en\"]",
     "first_seen": "2026-12-01T19:30:20Z",
-    "last_seen": "2026-12-06T13:18:58Z",
-    "updated": "2026-12-06T13:18:58Z",
+    "last_seen": "2026-12-06T21:48:27Z",
+    "updated": "2026-12-06T21:48:27Z",
     "wiki_edit_at": null
   }
 ]
