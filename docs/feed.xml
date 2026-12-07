@@ -5,7 +5,18 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 21:48:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:23:23 +0000</lastBuildDate>
+    <item>
+      <title>Jean-Michel Olivier</title>
+      <link>https://de.wikipedia.org/wiki/Jean-Michel_Olivier</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3168098</guid>
+      <pubDate>Mon, 07 Dec 2026 03:23:23 +0000</pubDate>
+      <description>Schweizer Schriftsteller und Literaturkritiker (73) — died 2026-12-05&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Jean-Michel_Olivier"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.rts.ch/info/culture/livres/2026/article/jean-michel-olivier-l-ecrivain-vaudois-s-eteint-a-74-ans-29439182.html"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-06T23:17:34Z</category>
+      <category>first_seen:2026-12-07T03:23:23Z</category>
+    </item>
     <item>
       <title>Stefan Regmunt</title>
       <link>https://de.wikipedia.org/wiki/Stefan_Regmunt</link>
@@ -55,7 +66,7 @@
       <link>https://en.wikipedia.org/wiki/Kevin_Godley</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1346874</guid>
       <pubDate>Sun, 06 Dec 2026 21:48:27 +0000</pubDate>
-      <description>English singer-songwriter, drummer (10cc, Godley &amp;amp; Creme) and music video director. (death announced on this date) (81) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kevin_Godley"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.loudersound.com/bands-artists/ex-10cc-godley-and-creme-man-kevin-godley-dead-at-81"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>English musician (10cc, Godley &amp;amp; Creme), songwriter (&amp;quot;Rubber Bullets&amp;quot;), and music video director. (81) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kevin_Godley"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.bbc.com/news/articles/cqrmg8m28gd2o"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-06</category>
       <category>wiki_edit:2026-12-06T21:42:03Z</category>
@@ -66,7 +77,8 @@
       <link>https://en.wikipedia.org/wiki/Jeanne_Pruett</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6172177</guid>
       <pubDate>Sun, 06 Dec 2026 21:48:27 +0000</pubDate>
-      <description>American singer-songwriter (&amp;quot;Satin Sheets&amp;quot;), complications from dementia. (91) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jeanne_Pruett"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://themusicuniverse.com/grand-ole-opry-member-jeanne-pruett-dies-at-91/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American country singer-songwriter (&amp;quot;Satin Sheets&amp;quot;, &amp;quot;I&amp;#x27;m Your Woman&amp;quot;, &amp;quot;You Don&amp;#x27;t Need to Move a Mountain&amp;quot;), complications from dementia. (91) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jeanne_Pruett"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Jeanne_Pruett"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://themusicuniverse.com/grand-ole-opry-member-jeanne-pruett-dies-at-91/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-06</category>
       <category>wiki_edit:2026-12-06T21:42:03Z</category>
@@ -88,7 +100,7 @@
       <link>https://en.wikipedia.org/wiki/Alice_Cook_%28figure_skater%29</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4725787</guid>
       <pubDate>Sun, 06 Dec 2026 21:48:27 +0000</pubDate>
-      <description>American Olympic figure skater (1976), complications from amyotrophic lateral sclerosis. (71) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alice_Cook_%28figure_skater%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Alice_Cook_%28Eiskunstl%C3%A4uferin%29"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.bostonglobe.com/2026/12/06/sports/alice-cook-wbz-reporter-dies/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>American Olympic figure skater (1976) and sports reporter, complications from amyotrophic lateral sclerosis. (71) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alice_Cook_%28figure_skater%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Alice_Cook_%28Eiskunstl%C3%A4uferin%29"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.cbsnews.com/boston/video/former-wbz-reporter-alice-cook-dies-at-71-after-battle-with-als/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-06</category>
