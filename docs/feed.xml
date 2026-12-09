@@ -5,17 +5,172 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 18:09:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:44:29 +0000</lastBuildDate>
     <item>
       <title>Viktor Saygin</title>
       <link>https://en.wikipedia.org/wiki/Viktor_Saygin</link>
-      <guid isPermaLink="false">slug:viktor-saygin|2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q142420839</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
       <description>Russian politician, member of the Murmansk Oblast Duma (since 1997). (72) — died 2026-12-08&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Viktor_Saygin"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.tv21.ru/news/2026/12/08/ushel-iz-zhizni-viktor-saygin"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-08</category>
-      <category>wiki_edit:2026-12-08T17:54:42Z</category>
-      <category>first_seen:2026-12-08T18:09:10Z</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Jeremy Leven</title>
+      <link>https://en.wikipedia.org/wiki/Jeremy_Leven</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q503907</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American film director and screenwriter (Don Juan DeMarco, The Notebook, My Sister&amp;#x27;s Keeper), prostate cancer. (85) — died 2026-12-08&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jeremy_Leven"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Jeremy_Leven"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
+      <category>source:en</category>
+      <category>death_date:2026-12-08</category>
+      <category>wiki_edit:2026-12-09T04:43:27Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Donato Marzano</title>
+      <link>https://en.wikipedia.org/wiki/Donato_Marzano</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q26465780</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Italian vice admiral, commander in chief Naval Fleet (2016&amp;amp;ndash;2019). (death announced on this date) (70) — died 2026-12-08&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Donato_Marzano"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.giornaledellavela.com/2026/12/08/donato-marzano-addio/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-08</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Hal Barwood</title>
+      <link>https://en.wikipedia.org/wiki/Hal_Barwood</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q670923</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American film director (Warning Sign), screenwriter (Dragonslayer), and video game designer (Indiana Jones and the Fate of Atlantis). (86) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hal_Barwood"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://mixnmojo.com/news/Hal-Barwood-filmmaker-turned-game-designer-dies-at-86"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-07</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Willie Nolan</title>
+      <link>https://en.wikipedia.org/wiki/Willie_Nolan_%28Gaelic_footballer%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q142293266</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Irish Gaelic footballer (Clara, Offaly). (87) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Willie_Nolan_%28Gaelic_footballer%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.independent.ie/sport/gaa/gaelic-football/offaly-in-mourning-after-death-of-their-first-all-ireland-football-final-captain-willie-nolan/a/165687514.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-06</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Sindou Yéo</title>
+      <link>https://en.wikipedia.org/wiki/Sindou_Y%C3%A9o</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q142403321</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Ivorian-Chadian footballer (Nizwa, USM d&amp;#x27;Oujda, Chad national team), cardiac arrest. (26) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Sindou_Y%C3%A9o"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.gazzetta.it/en/football/international-football/08-12-2026/sindou-yeo-collapses-on-pitch-chad-international-footballer-dies-aged-26.shtml"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-06</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>L. Yves Fortier</title>
+      <link>https://en.wikipedia.org/wiki/Yves_Fortier_%28ambassador%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3205904</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Canadian lawyer and diplomat, permanent representative of Canada to the United Nations (1988–1991) and president of the United Nations Security Council (1989). (91) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Yves_Fortier_%28ambassador%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.historicacanada.ca/news-media/president-notes/in-memoriam-l-yves-fortier"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-06</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Ante Hameršmit</title>
+      <link>https://en.wikipedia.org/wiki/Ante_Hamer%C5%A1mit</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q2852645</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Croatian football player (Proleter Zrenjanin, Orléans) and manager (Sablé FC). (77) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ante_Hamer%C5%A1mit"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.ouest-france.fr/necrologie/figure-du-football-en-sarthe-ante-hamersmit-est-decede-joueur-a-lusm-il-avait-aussi-entraine-a-la-fleche-et-a-sable-e2cf63e4-f328-11f1-9de7-14f6dada3729"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-06</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Jean-Marcel Bouguereau</title>
+      <link>https://en.wikipedia.org/wiki/Jean-Marcel_Bouguereau</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3167517</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>French journalist (Libération, Le Nouvel Observateur). (80) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jean-Marcel_Bouguereau"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.liberation.fr/economie/medias/jean-marcel-bouguereau-mort-dun-pionnier-de-libe-20261207_GOWCNACD6FBTZNRI7SC6ZZJLRM/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Jan Galandauer</title>
+      <link>https://en.wikipedia.org/wiki/Jan_Galandauer</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q17138282</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>Czech historian. (90) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jan_Galandauer"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.idnes.cz/zpravy/domaci/zemrel-historik-ceskych-dejin-habsburkove-jan-galandauer.A261206_140304_domaci_sahu"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Charles Calello</title>
+      <link>https://en.wikipedia.org/wiki/Charles_Calello</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3433371</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American arranger, conductor and singer (The Four Seasons). (88) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Charles_Calello"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.broadwayworld.com/cabaret/article/Remembering-Legendary-Music-Arranger-Charles-Calello-20261208"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Barry Moser</title>
+      <link>https://en.wikipedia.org/wiki/Barry_Moser</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4864543</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American printmaker, illustrator and educator. (86) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Barry_Moser"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.publishersweekly.com/pw/by-topic/childrens/childrens-authors/article/101981-obituary-barry-moser.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Michel Arcand</title>
+      <link>https://en.wikipedia.org/wiki/Michel_Arcand</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1930637</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>–77, Canadian film editor (Night Zoo, Léolo, The Rocket). (76) — died 2026-12-04&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Michel_Arcand"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.noovomoi.ca/en-vedette/article/karine-vanasse-et-chloe-robichaud-soulignent-le-deces-dun-grand-nom-du-cinema-michel-arcand/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-04</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Paul Horn</title>
+      <link>https://en.wikipedia.org/wiki/Paul_Horn_%28computer_scientist%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7151380</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American computer scientist. (80) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Paul_Horn_%28computer_scientist%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.nyas.org/ideas-insights/blog/in-memoriam-dr-paul-m-horn-1946-2026/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
+    </item>
+    <item>
+      <title>Arthur Monty M. Ahalt</title>
+      <link>https://en.wikipedia.org/wiki/Arthur_Monty_M._Ahalt</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4799744</guid>
+      <pubDate>Wed, 09 Dec 2026 04:44:29 +0000</pubDate>
+      <description>American jurist. (84) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Arthur_Monty_M._Ahalt"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://kalasfuneralhomes.com/obituaries/Arthur%22Monty%22-Ahalt,Jr.-48209"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-03</category>
+      <category>wiki_edit:2026-12-09T03:26:00Z</category>
+      <category>first_seen:2026-12-09T04:44:29Z</category>
     </item>
     <item>
       <title>Bekir Bozdağ</title>
@@ -24,6 +179,17 @@
       <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
       <description>Turkish lawyer and politician, three-time minister of justice, deputy prime minister (2011–2013, 2017–2018), and deputy speaker of the Grand National Assembly (2023–2026), cancer. (61) — died 2026-12-08&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Bekir_Bozda%C4%9F"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Bekir_Bozda%C4%9F"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://balkaninsight.com/2026/12/08/turkish-ex-justice-minister-bekir-bozdag-loyal-ally-of-erdogan-dies/bi/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
+      <category>source:en</category>
+      <category>death_date:2026-12-08</category>
+      <category>wiki_edit:2026-12-08T17:54:42Z</category>
+      <category>first_seen:2026-12-08T18:09:10Z</category>
+    </item>
+    <item>
+      <title>Viktor Saygin</title>
+      <link>https://en.wikipedia.org/wiki/Viktor_Saygin</link>
+      <guid isPermaLink="false">slug:viktor-saygin|2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
+      <description>Russian politician, member of the Murmansk Oblast Duma (since 1997). (72) — died 2026-12-08&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Viktor_Saygin"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.tv21.ru/news/2026/12/08/ushel-iz-zhizni-viktor-saygin"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-08</category>
       <category>wiki_edit:2026-12-08T17:54:42Z</category>
@@ -45,7 +211,7 @@
       <link>https://en.wikipedia.org/wiki/Konstantin_Savenkov</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1782764</guid>
       <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
-      <description>Kazakhstani professional ice hockey forward. (36) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Konstantin_Savenkov"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://hokej.net/artykul/nie-zyje-byly-reprezentant-kazachstanu-gral-na-mistrzostwach-swiata-w-krakowie"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Kazakhstani ice hockey player (Torpedo Ust-Kamenogorsk). (36) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Konstantin_Savenkov"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://hokej.net/artykul/nie-zyje-byly-reprezentant-kazachstanu-gral-na-mistrzostwach-swiata-w-krakowie"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-08T17:54:42Z</category>
@@ -56,7 +222,7 @@
       <link>https://en.wikipedia.org/wiki/Gloria_Polanco</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3109134</guid>
       <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
-      <description>Gloria Polanco, Colombian politician, MP (2002–2006). — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gloria_Polanco"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.infobae.com/colombia/2026/12/08/murio-gloria-polanco-de-lozada-excongresista-del-huila-que-sobrevivio-a-seis-anos-de-secuestro-por-las-farc/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Gloria Polanco, Colombian politician, deputy (2002–2006). — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gloria_Polanco"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.infobae.com/colombia/2026/12/08/murio-gloria-polanco-de-lozada-excongresista-del-huila-que-sobrevivio-a-seis-anos-de-secuestro-por-las-farc/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-08T17:54:42Z</category>
@@ -78,7 +244,7 @@
       <link>https://en.wikipedia.org/wiki/Cornelia_Froboess</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q70331</guid>
       <pubDate>Tue, 08 Dec 2026 18:09:10 +0000</pubDate>
-      <description>German singer and actress (The Dream of Lieschen Mueller). (83) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Cornelia_Froboess"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Cornelia_Froboess"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.traunsteiner-tagblatt.de/region/nachrichten-aus-bayern_artikel,-schauspielerin-und-saengerin-cornelia-froboess-gestorben-_arid,1030748.html"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>German singer and actress (The Dream of Lieschen Mueller, Is Geraldine an Angel?, Help, My Bride Steals). (83) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Cornelia_Froboess"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Cornelia_Froboess"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.traunsteiner-tagblatt.de/region/nachrichten-aus-bayern_artikel,-schauspielerin-und-saengerin-cornelia-froboess-gestorben-_arid,1030748.html"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
@@ -225,7 +391,7 @@
       <link>https://en.wikipedia.org/wiki/Jefferson_Camacho</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q105300204</guid>
       <pubDate>Tue, 08 Dec 2026 04:59:22 +0000</pubDate>
-      <description>Ecuadorian footballer (Barcelona, Emelec, national team). (death announced on this date) (78) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jefferson_Camacho"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.eluniverso.com/deportes/campeonato-ecuatoriano/adios-a-jefferson-camacho-uno-de-los-mejores-defensores-del-futbol-ecuatoriano-en-los-70-nota/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Ecuadorian footballer (Barcelona, Emelec, national team). (78) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jefferson_Camacho"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.eluniverso.com/deportes/campeonato-ecuatoriano/adios-a-jefferson-camacho-uno-de-los-mejores-defensores-del-futbol-ecuatoriano-en-los-70-nota/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-08T04:05:24Z</category>
@@ -348,7 +514,8 @@
       <link>https://en.wikipedia.org/wiki/Paul_F._Zukunft</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7150572</guid>
       <pubDate>Tue, 08 Dec 2026 04:59:22 +0000</pubDate>
-      <description>American admiral, commandant of the Coast Guard (2014–2018). (71) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Paul_F._Zukunft"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.hstoday.us/industry/industry-news/former-u-s-coast-guard-commandant-admiral-paul-zukunft-dies-at-71/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American admiral, commandant of the Coast Guard (2014–2018). (71) — died 2026-12-03&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Paul_F._Zukunft"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Paul_F._Zukunft"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.hstoday.us/industry/industry-news/former-u-s-coast-guard-commandant-admiral-paul-zukunft-dies-at-71/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-03</category>
       <category>wiki_edit:2026-12-08T04:05:24Z</category>
@@ -392,7 +559,7 @@
       <link>https://en.wikipedia.org/wiki/Paul_Sabapathy</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q20966552</guid>
       <pubDate>Mon, 07 Dec 2026 15:06:05 +0000</pubDate>
-      <description>–83, British public administrator, lord lieutenant of the West Midlands (2007–2015), complications from a stroke. (death announced on this date) (82) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Paul_Sabapathy"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.bbc.com/news/articles/c6n839ey3k75o"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>British public administrator, lord lieutenant of the West Midlands (2007–2015), complications from a stroke. (death announced on this date) (84) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Paul_Sabapathy"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.bbc.com/news/articles/c6n839ey3k75o"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-07T14:52:12Z</category>
@@ -403,7 +570,7 @@
       <link>https://en.wikipedia.org/wiki/Norodom_Sirivudh</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q11792943</guid>
       <pubDate>Mon, 07 Dec 2026 15:06:05 +0000</pubDate>
-      <description>Cambodian politician, deputy prime minister (2004–2006), minister of interior (2004–2006) and of foreign affairs (1993–1994). (75) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Norodom_Sirivudh"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://kiripost.com/stories/former-foreign-minister-and-royal-family-member-norodom-sirivudh-dies-at-75"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Cambodian politician, deputy prime minister (2004–2006), minister of interior (2004–2006) and foreign affairs (1993–1994). (75) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Norodom_Sirivudh"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://kiripost.com/stories/former-foreign-minister-and-royal-family-member-norodom-sirivudh-dies-at-75"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-07T14:52:12Z</category>
