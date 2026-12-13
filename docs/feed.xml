@@ -5,13 +5,135 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 14:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:23:31 +0000</lastBuildDate>
+    <item>
+      <title>Cino Ricci</title>
+      <link>https://en.wikipedia.org/wiki/Cino_Ricci</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3677258</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>Italian yachtsman and sailor. (92) — died 2026-12-12&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Cino_Ricci"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.gazzetta.it/vela/12-12-2026/cino-ricci-morto-vela.shtml"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-12</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Musa Musa</title>
+      <link>https://en.wikipedia.org/wiki/Musa_Musa</link>
+      <guid isPermaLink="false">slug:musa-musa|2026-12-11</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>Palestinian basketball player (national team), airstrike. (39) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Musa_Musa"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="http://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-11</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>William F. Boyland</title>
+      <link>https://en.wikipedia.org/wiki/William_F._Boyland</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q28229268</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>American politician, member of the New York State Assembly (1982–2003), cancer. (86) — died 2026-12-10&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/William_F._Boyland"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://brooklyn.news12.com/former-brooklyn-assemblyman-william-frank-boyland-sr-dies-at-86"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-10</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Tom Walsh</title>
+      <link>https://en.wikipedia.org/wiki/Tom_Walsh_%28Thomastown_hurler%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7817979</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>Irish hurler (Thomastown, Kilkenny GAA). (82) — died 2026-12-10&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Tom_Walsh_%28Thomastown_hurler%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.kilkennypeople.ie/sport/gaa/rip-tributes-to-former-all-ireland-winning-kilkenny-gaa-hurler-9499935"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-10</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Al Leong</title>
+      <link>https://en.wikipedia.org/wiki/Al_Leong</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1517888</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>American actor (Die Hard, Lethal Weapon, Bill &amp;amp; Ted&amp;#x27;s Excellent Adventure), complications from a stroke. (74) — died 2026-12-10&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Al_Leong"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Al_Leong"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
+      <category>source:en</category>
+      <category>death_date:2026-12-10</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Richard E. Quandt</title>
+      <link>https://en.wikipedia.org/wiki/Richard_E._Quandt</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7325399</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>Hungarian-American economist. (96) — died 2026-12-09&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Richard_E._Quandt"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://economics.princeton.edu/news/celebrating-the-life-and-work-of-richard-quandt/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-09</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Werner Winsemann</title>
+      <link>https://en.wikipedia.org/wiki/Werner_Winsemann</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1415742</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>German football referee. (93) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Werner_Winsemann"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://bcsoccer.net/news/116784"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-06</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Wally Richardson</title>
+      <link>https://de.wikipedia.org/wiki/Wally_Richardson</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q29169078</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>US-amerikanischer Gitarrist (96) — died 2026-12-05&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Wally_Richardson"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.echovita.com/us/obituaries/pa/dallas/wallace-richardson-22552200"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-12T19:09:03Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Bob Botz</title>
+      <link>https://en.wikipedia.org/wiki/Bob_Botz</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4931885</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>American baseball player (Los Angeles Angels). (91) — died 2026-12-05&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Bob_Botz"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.si.com/mlb/angels/onsi/bob-botz-cause-of-death-mets-milwaukee-braves-atlanta-crackers-st-louis-cardinals"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-05</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Parry Teasdale</title>
+      <link>https://en.wikipedia.org/wiki/Parry_Teasdale</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q20685087</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>American video artist and newspaper publisher. (78) — died 2026-12-04&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Parry_Teasdale"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.thecolumbiapaper.com/sections/breaking-news/articles/founder-of-the-columbia-paper-parry-teasdale-dies-at-78"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-04</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
+    <item>
+      <title>Yozo Shimano</title>
+      <link>https://en.wikipedia.org/wiki/Yozo_Shimano</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q126945715</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:31 +0000</pubDate>
+      <description>Japanese manufacturing executive (Shimano). (78) — died 2026-12-01&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Yozo_Shimano"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.jiji.com/jc/article?k=2026120300460"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-01</category>
+      <category>wiki_edit:2026-12-13T01:12:19Z</category>
+      <category>first_seen:2026-12-13T06:23:31Z</category>
+    </item>
     <item>
       <title>Rabeya Chowdhury</title>
       <link>https://en.wikipedia.org/wiki/Rabeya_Chowdhury</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q89858189</guid>
       <pubDate>Sat, 12 Dec 2026 14:42:42 +0000</pubDate>
-      <description>Bangladeshi politician, MP (1979–1982, 1991–1996, 2005–2006). (91) — died 2026-12-12&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Rabeya_Chowdhury"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://observerbd.com/news/612948"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Bangladeshi politician, MP (1979–1982, 1991–1996, 2005–2006). (85) — died 2026-12-12&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Rabeya_Chowdhury"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.thedailystar.net/news/bangladesh/obituary/news/bnp-vice-chairman-rabeya-chowdhury-no-more-4359051"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-12</category>
       <category>wiki_edit:2026-12-12T14:22:12Z</category>
@@ -73,17 +195,6 @@
       <category>first_seen:2026-12-12T14:42:42Z</category>
     </item>
     <item>
-      <title>Punch</title>
-      <link>https://en.wikipedia.org/wiki/Punch_%28monkey%29</link>
-      <guid isPermaLink="false">slug:punch|2026-12-11</guid>
-      <pubDate>Sat, 12 Dec 2026 14:42:42 +0000</pubDate>
-      <description>Japanese macaque, complications from balantidiasis. (1) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Punch_%28monkey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.independent.co.uk/bulletin/news/punch-monkey-death-ichikawa-zoo-japan-b3100961.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
-      <category>source:en</category>
-      <category>death_date:2026-12-11</category>
-      <category>wiki_edit:2026-12-12T14:22:12Z</category>
-      <category>first_seen:2026-12-12T14:42:42Z</category>
-    </item>
-    <item>
       <title>Norm Goss Jr.</title>
       <link>https://en.wikipedia.org/wiki/Norm_Goss_Jr.</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q136332834</guid>
@@ -99,7 +210,18 @@
       <link>https://en.wikipedia.org/wiki/Jorge_Gonz%C3%A1lez_%28keyboardist%29</link>
       <guid isPermaLink="false">slug:jorge-gonzalez|2026-12-11</guid>
       <pubDate>Sat, 12 Dec 2026 14:42:42 +0000</pubDate>
-      <description>Chilean keyboardist (Los Ángeles Negros). (death announced on this date) (83) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jorge_Gonz%C3%A1lez_%28keyboardist%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.biobiochile.cl/noticias/artes-y-cultura/musica/2026/12/11/muere-jorge-gonzalez-evans-tecladista-original-de-los-angeles-negros-a-los-75-anos-de-edad.shtml"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Chilean keyboardist (Los Ángeles Negros). (83) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jorge_Gonz%C3%A1lez_%28keyboardist%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://elpais.com/chile/2026-12-12/muere-jorge-gonzalez-evans-el-tecladista-original-de-los-angeles-negros.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-11</category>
+      <category>wiki_edit:2026-12-12T14:22:12Z</category>
+      <category>first_seen:2026-12-12T14:42:42Z</category>
+    </item>
+    <item>
+      <title>Punch</title>
+      <link>https://en.wikipedia.org/wiki/Punch_%28monkey%29</link>
+      <guid isPermaLink="false">slug:punch|2026-12-11</guid>
+      <pubDate>Sat, 12 Dec 2026 14:42:42 +0000</pubDate>
+      <description>Japanese macaque, complications from balantidiasis. (1) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Punch_%28monkey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.independent.co.uk/bulletin/news/punch-monkey-death-ichikawa-zoo-japan-b3100961.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-11</category>
       <category>wiki_edit:2026-12-12T14:22:12Z</category>
@@ -132,7 +254,7 @@
       <link>https://en.wikipedia.org/wiki/Alex_Cooper_%28architect%29</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4716853</guid>
       <pubDate>Sat, 12 Dec 2026 14:42:42 +0000</pubDate>
-      <description>American architect and urban designer. (90) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alex_Cooper_%28architect%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American architect and urban designer. (90) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alex_Cooper_%28architect%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://qz.com/alexander-cooper-architect-urban-designer-died-121126"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-12T14:22:12Z</category>
@@ -228,6 +350,17 @@
       <category>first_seen:2026-12-11T23:18:38Z</category>
     </item>
     <item>
+      <title>Punch</title>
+      <link>https://en.wikipedia.org/wiki/Punch_the_Monkey</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q138358320</guid>
+      <pubDate>Fri, 11 Dec 2026 23:18:38 +0000</pubDate>
+      <description>Japanese macaque, complications from balantidiasis. (1) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Punch_the_Monkey"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.independent.co.uk/bulletin/news/punch-monkey-death-ichikawa-zoo-japan-b3100961.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-11</category>
+      <category>wiki_edit:2026-12-11T22:39:35Z</category>
+      <category>first_seen:2026-12-11T23:18:38Z</category>
+    </item>
+    <item>
       <title>Maurice Ponga</title>
       <link>https://en.wikipedia.org/wiki/Maurice_Ponga</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q544880</guid>
@@ -289,17 +422,6 @@
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q281433</guid>
       <pubDate>Fri, 11 Dec 2026 23:18:38 +0000</pubDate>
       <description>Hungarian politician, MP (1998–2004) and MEP (since 2004). (54) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Andr%C3%A1s_Gy%C3%BCrk"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://magyarjelen.hu/belfold/34882-elhunyt-gyurk-andras-a-fidesz-ep-kepviseloje-es-egykori-kampanyfonoke"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
-      <category>source:en</category>
-      <category>death_date:2026-12-11</category>
-      <category>wiki_edit:2026-12-11T22:39:35Z</category>
-      <category>first_seen:2026-12-11T23:18:38Z</category>
-    </item>
-    <item>
-      <title>Punch</title>
-      <link>https://en.wikipedia.org/wiki/Punch_%28monkey%29</link>
-      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q138358320</guid>
-      <pubDate>Fri, 11 Dec 2026 23:18:38 +0000</pubDate>
-      <description>Japanese macaque, complications from balantidiasis. (1) — died 2026-12-11&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Punch_%28monkey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.independent.co.uk/bulletin/news/punch-monkey-death-ichikawa-zoo-japan-b3100961.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-11</category>
       <category>wiki_edit:2026-12-11T22:39:35Z</category>
@@ -389,7 +511,7 @@
       <link>https://en.wikipedia.org/wiki/Pat_Farrah</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7143429</guid>
       <pubDate>Fri, 11 Dec 2026 23:18:38 +0000</pubDate>
-      <description>Pat Farrah, American retail executive, co-founder of Home Depot. — died 2026-12-09&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Pat_Farrah"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.cbsnews.com/atlanta/news/pat-farrah-who-helped-launch-home-depot-in-atlanta-dies/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>–82, American retail executive, co-founder of Home Depot. (81) — died 2026-12-09&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Pat_Farrah"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.cbsnews.com/atlanta/news/pat-farrah-who-helped-launch-home-depot-in-atlanta-dies/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-09</category>
       <category>wiki_edit:2026-12-11T22:39:35Z</category>
@@ -400,7 +522,8 @@
       <link>https://en.wikipedia.org/wiki/Olav_Jordet</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q941788</guid>
       <pubDate>Fri, 11 Dec 2026 23:18:38 +0000</pubDate>
-      <description>Norwegian biathlete, world champion (1965, 1966, 1967). (86) — died 2026-12-09&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Olav_Jordet"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.vg.no/sport/i/3B9rAL/olav-jordet-er-doed"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Norwegian biathlete, world champion (1965, 1966, 1967). (86) — died 2026-12-09&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Olav_Jordet"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Olav_Jordet"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.vg.no/sport/i/3B9rAL/olav-jordet-er-doed"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-09</category>
       <category>wiki_edit:2026-12-11T22:39:35Z</category>
@@ -722,7 +845,8 @@
       <link>https://en.wikipedia.org/wiki/Afanasijs_Kuzmins</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q382044</guid>
       <pubDate>Fri, 11 Dec 2026 05:48:01 +0000</pubDate>
-      <description>Latvian sport shooter, Olympic champion (1988) and silver medalist (1992). (death announced on this date) (79) — died 2026-12-10&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Afanasijs_Kuzmins"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://mixnews.lv/sports/2026/12/10/ushel-iz-zhizni-olimpiyskiy-chempion-po-strelbe-afanasiy-kuzmin-legenda-latviyskogo-i-mirovogo-sporta/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Latvian sport shooter, Olympic champion (1988) and silver medalist (1992). (79) — died 2026-12-10&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Afanasijs_Kuzmins"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Afanasijs_Kuzmins"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.olympedia.org/athletes/43227"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-10</category>
       <category>wiki_edit:2026-12-11T05:19:46Z</category>
@@ -1316,7 +1440,8 @@
       <link>https://en.wikipedia.org/wiki/Doug_Moran</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5300761</guid>
       <pubDate>Wed, 09 Dec 2026 20:43:27 +0000</pubDate>
-      <description>Scottish footballer (Falkirk, Ipswich Town, Cowdenbeath). (92) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Doug_Moran"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.itfc.co.uk/news/2026/december/09/Former-Ipswich-Town-footballer-Doug-Moran/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Scottish footballer (Falkirk, Ipswich Town, Cowdenbeath). (92) — died 2026-12-06&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Doug_Moran"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Doug_Moran"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.itfc.co.uk/news/2026/december/09/Former-Ipswich-Town-footballer-Doug-Moran/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-06</category>
       <category>wiki_edit:2026-12-09T20:29:31Z</category>
@@ -2841,7 +2966,7 @@
       <link>https://en.wikipedia.org/wiki/Kazimierz_Kaczor</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6381184</guid>
       <pubDate>Fri, 04 Dec 2026 18:59:14 +0000</pubDate>
-      <description>Polish actor (Zmiennicy, 4 Alternative Street) and game show host (Jeopardy! Poland). (death announced on this date) (85) — died 2026-12-04&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kazimierz_Kaczor"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://ewarszawa.pl/news-news-6984-nie_zyje_kazimierz_kaczor_polacy_pokochali_go_jako_jana_serce"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Polish actor (Zmiennicy, 4 Alternative Street) and game show host (Jeopardy! Poland). (85) — died 2026-12-04&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kazimierz_Kaczor"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://ewarszawa.pl/news-news-6984-nie_zyje_kazimierz_kaczor_polacy_pokochali_go_jako_jana_serce"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-04</category>
       <category>wiki_edit:2026-12-04T17:52:54Z</category>
