@@ -5,13 +5,57 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 19:58:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:27:09 +0000</lastBuildDate>
+    <item>
+      <title>Daniel R. Jenky</title>
+      <link>https://en.wikipedia.org/wiki/Daniel_R._Jenky</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1162333</guid>
+      <pubDate>Sun, 20 Dec 2026 23:27:09 +0000</pubDate>
+      <description>American Roman Catholic prelate, bishop of Peoria (2002–2022) and as an auxiliary bishop Fort Wayne-South Bend (1997-2002) (79) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Daniel_R._Jenky"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.25newsnow.com/2026/12/20/catholic-diocese-peoria-announces-death-its-former-leader/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-20</category>
+      <category>wiki_edit:2026-12-20T23:24:13Z</category>
+      <category>first_seen:2026-12-20T23:27:09Z</category>
+    </item>
+    <item>
+      <title>Bobby Barth</title>
+      <link>https://en.wikipedia.org/wiki/Bobby_Barth</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4934747</guid>
+      <pubDate>Sun, 20 Dec 2026 23:27:09 +0000</pubDate>
+      <description>American singer-songwriter (Blackfoot). (death announced on this date) (74) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Bobby_Barth"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://chaoszine.net/bobby-barth-axe-formerly-of-blackfoot-has-passed-away/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-20</category>
+      <category>wiki_edit:2026-12-20T23:24:13Z</category>
+      <category>first_seen:2026-12-20T23:27:09Z</category>
+    </item>
+    <item>
+      <title>Gilbert Padilla</title>
+      <link>https://en.wikipedia.org/wiki/Gilbert_Padilla</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q63190455</guid>
+      <pubDate>Sun, 20 Dec 2026 23:27:09 +0000</pubDate>
+      <description>American labor leader and civil rights activist, complications from dementia. (98) — died 2026-12-19&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gilbert_Padilla"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.latimes.com/california/story/2026-12-20/gilbert-padilla-dead"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-19</category>
+      <category>wiki_edit:2026-12-20T23:24:13Z</category>
+      <category>first_seen:2026-12-20T23:27:09Z</category>
+    </item>
+    <item>
+      <title>Ernstgeorg Hering</title>
+      <link>https://de.wikipedia.org/wiki/Ernstgeorg_Hering</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q26479124</guid>
+      <pubDate>Sun, 20 Dec 2026 23:27:09 +0000</pubDate>
+      <description>deutscher Theaterregisseur und Dramaturg (84) — died 2026-12-10&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Ernstgeorg_Hering"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.berliner-zeitung.de/article/ernstgeorg-hering-berliner-volksbuehne-regisseur-10721643"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-10</category>
+      <category>wiki_edit:2026-12-20T22:24:41Z</category>
+      <category>first_seen:2026-12-20T23:27:09Z</category>
+    </item>
     <item>
       <title>Solomon H. Snyder</title>
       <link>https://en.wikipedia.org/wiki/Solomon_H._Snyder</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1681665</guid>
       <pubDate>Sun, 20 Dec 2026 19:58:15 +0000</pubDate>
-      <description>American neuroscientist. (87) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Solomon_H._Snyder"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Solomon_H._Snyder"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.baltimoresun.com/2026/12/20/solomon-snyder-johns-hopkins-obituary/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>American neuroscientist. (87) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Solomon_H._Snyder"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Solomon_H._Snyder"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.sollevinson.com/obituaries/solomon-h-snyder"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-20</category>
@@ -42,11 +86,12 @@
     </item>
     <item>
       <title>Peter Assmann</title>
-      <link>https://de.wikipedia.org/wiki/Peter_Assmann</link>
+      <link>https://en.wikipedia.org/wiki/Peter_Assmann</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q85418</guid>
       <pubDate>Sun, 20 Dec 2026 19:58:15 +0000</pubDate>
-      <description>österreichischer Kunsthistoriker, Museumsleiter, Schriftsteller und bildender Künstler (63) — died 2026-12-19&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Peter_Assmann"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://ooe.orf.at/stories/3384494/"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <description>Austrian art historian. (63) — died 2026-12-19&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Peter_Assmann"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Peter_Assmann"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://ooe.orf.at/stories/3384494/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
+      <category>source:en</category>
       <category>death_date:2026-12-19</category>
       <category>wiki_edit:2026-12-20T18:43:53Z</category>
       <category>first_seen:2026-12-20T19:58:15Z</category>
@@ -56,7 +101,8 @@
       <link>https://en.wikipedia.org/wiki/Elena_Langer</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5359054</guid>
       <pubDate>Sun, 20 Dec 2026 19:58:15 +0000</pubDate>
-      <description>British composer, cancer. (52) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Elena_Langer"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://slippedisc.com/2026/12/3-weeks-after-opera-premiere-composer-dies-at-52/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>British composer, cancer. (52) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Elena_Langer"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Elena_Langer"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://slippedisc.com/2026/12/3-weeks-after-opera-premiere-composer-dies-at-52/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-18</category>
       <category>wiki_edit:2026-12-20T19:49:42Z</category>
