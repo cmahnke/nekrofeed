@@ -5,7 +5,29 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 00:52:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:58:08 +0000</lastBuildDate>
+    <item>
+      <title>Jerónimo García Bermejo</title>
+      <link>https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Garc%C3%ADa_Bermejo</link>
+      <guid isPermaLink="false">slug:jeronimo-garcia-bermejo|2026-12-15</guid>
+      <pubDate>Sun, 20 Dec 2026 07:58:08 +0000</pubDate>
+      <description>Spanish physician and politician, member of the Cortes of Castile and León. (71) — died 2026-12-15&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Garc%C3%ADa_Bermejo"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.laopiniondezamora.es/zamora/2026/12/15/fallece-71-anos-jeronimo-garcia-137531181.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-15</category>
+      <category>wiki_edit:2026-12-20T07:37:37Z</category>
+      <category>first_seen:2026-12-20T07:58:08Z</category>
+    </item>
+    <item>
+      <title>Lyle Campbell</title>
+      <link>https://en.wikipedia.org/wiki/Lyle_Campbell</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1450352</guid>
+      <pubDate>Sun, 20 Dec 2026 07:58:08 +0000</pubDate>
+      <description>American linguist. (84) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Lyle_Campbell"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://endangeredlanguages.com/lyle-campbell"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-07</category>
+      <category>wiki_edit:2026-12-20T07:37:37Z</category>
+      <category>first_seen:2026-12-20T07:58:08Z</category>
+    </item>
     <item>
       <title>George Cushingberry Jr.</title>
       <link>https://en.wikipedia.org/wiki/George_Cushingberry_Jr.</link>
