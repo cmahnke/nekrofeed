@@ -5,7 +5,40 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 22:58:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:36:43 +0000</lastBuildDate>
+    <item>
+      <title>Tri Tharyat</title>
+      <link>https://en.wikipedia.org/wiki/Tri_Tharyat</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q114554113</guid>
+      <pubDate>Tue, 22 Dec 2026 06:36:43 +0000</pubDate>
+      <description>Indonesian diplomat. (60) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Tri_Tharyat"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://rm.id/baca-berita/nasional/340180/innalillahi-staf-khusus-menlu-sekaligus-eks-dubes-ri-kuwait-tri-tharyat-wafat"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T05:13:21Z</category>
+      <category>first_seen:2026-12-22T06:36:43Z</category>
+    </item>
+    <item>
+      <title>Karl Brunner</title>
+      <link>https://de.wikipedia.org/wiki/Karl_Brunner_%28Rennrodler%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1352768</guid>
+      <pubDate>Tue, 22 Dec 2026 06:36:43 +0000</pubDate>
+      <description>italienischer Rennrodler und Rodeltrainer (75) — died 2026-12-20&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Karl_Brunner_%28Rennrodler%29"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.rodel-austria.at/rodelverband/news/detail/nachruf-karl-brunner"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-20</category>
+      <category>wiki_edit:2026-12-22T06:14:37Z</category>
+      <category>first_seen:2026-12-22T06:36:43Z</category>
+    </item>
+    <item>
+      <title>Shannon Withem</title>
+      <link>https://en.wikipedia.org/wiki/Shannon_Withem</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7488990</guid>
+      <pubDate>Tue, 22 Dec 2026 06:36:43 +0000</pubDate>
+      <description>American baseball player (Toronto Blue Jays). (54) — died 2026-12-12&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Shannon_Withem"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.griffinfuneralhome.com/obituary/shannon-withem"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-12</category>
+      <category>wiki_edit:2026-12-22T05:13:21Z</category>
+      <category>first_seen:2026-12-22T06:36:43Z</category>
+    </item>
     <item>
       <title>Yoon Dong-yoon</title>
       <link>https://en.wikipedia.org/wiki/Yoon_Dong-yoon</link>
@@ -66,7 +99,8 @@
       <link>https://en.wikipedia.org/wiki/Richard_Portnow</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q3361195</guid>
       <pubDate>Mon, 21 Dec 2026 22:58:46 +0000</pubDate>
-      <description>American actor (The Sopranos, Barton Fink, Hitchcock), suicide. (79) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Richard_Portnow"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.tmz.com/2026/12/21/richard-portnow-dead/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American actor (The Sopranos, Barton Fink, Hitchcock), suicide. (79) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Richard_Portnow"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Richard_Portnow"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.hollywoodreporter.com/tv/tv-news/richard-portnow-dead-the-sopranos-actor-79-1236781781/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-20</category>
       <category>wiki_edit:2026-12-21T22:43:04Z</category>
@@ -231,7 +265,7 @@
       <link>https://en.wikipedia.org/wiki/Gregory_Rokosh</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q56199679</guid>
       <pubDate>Mon, 21 Dec 2026 22:58:46 +0000</pubDate>
-      <description>Canadian Olympic rower. (84) — died 2026-12-13&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gregory_Rokosh"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://row-360.com/news/greg-rokosh-olympic-rower-dies"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Canadian Olympic rower (1972). (84) — died 2026-12-13&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gregory_Rokosh"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://row-360.com/news/greg-rokosh-olympic-rower-dies"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-13</category>
       <category>wiki_edit:2026-12-21T22:43:04Z</category>
@@ -318,11 +352,12 @@
     </item>
     <item>
       <title>Ralphe Armstrong</title>
-      <link>https://de.wikipedia.org/wiki/Ralphe_Armstrong</link>
+      <link>https://en.wikipedia.org/wiki/Ralphe_Armstrong</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q11997026</guid>
       <pubDate>Mon, 21 Dec 2026 14:58:18 +0000</pubDate>
-      <description>US-amerikanischer Fusion- und Jazzmusiker (70) — died 2026-12-20&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Ralphe_Armstrong"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://eu.freep.com/story/entertainment/music/brian-mccollum/2026/12/20/ralphe-armstrong-detroit-bass-obituary/93323999007/"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <description>American bassist (Mahavishnu Orchestra, Jean-Luc Ponty, Aretha Franklin). (70) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ralphe_Armstrong"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Ralphe_Armstrong"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.freep.com/story/entertainment/music/brian-mccollum/2026/12/20/ralphe-armstrong-detroit-bass-obituary/93323999007/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
+      <category>source:en</category>
       <category>death_date:2026-12-20</category>
       <category>wiki_edit:2026-12-21T14:45:34Z</category>
       <category>first_seen:2026-12-21T14:58:18Z</category>
@@ -433,7 +468,7 @@
       <link>https://en.wikipedia.org/wiki/Frankie_Valli</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q465632</guid>
       <pubDate>Mon, 21 Dec 2026 05:23:54 +0000</pubDate>
-      <description>American Hall of Fame singer (The Four Seasons, &amp;quot;Grease&amp;quot;) and actor (The Sopranos), pneumonia. (92) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Frankie_Valli"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Frankie_Valli"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>American Hall of Fame singer (The Four Seasons, &amp;quot;Grease&amp;quot;, &amp;quot;Can’t Take My Eyes Off You&amp;quot;) and actor (The Sopranos), respiratory failure complicated by pneumonia. (92) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Frankie_Valli"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Frankie_Valli"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-20</category>
@@ -694,7 +729,7 @@
       <link>https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q609762</guid>
       <pubDate>Sun, 20 Dec 2026 14:25:33 +0000</pubDate>
-      <description>Finnish ice hockey player (San Jose Sharks, Dallas Stars, Chicago Blackhawks), Stanley Cup champion (2010), in-home accident. (43) — died 2026-12-19&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Antti_Niemi_%28Eishockeyspieler%29"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>Finnish ice hockey player (San Jose Sharks, Dallas Stars, Chicago Blackhawks), Stanley Cup champion (2010). (43) — died 2026-12-19&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Antti_Niemi_%28Eishockeyspieler%29"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-19</category>
@@ -1553,7 +1588,7 @@
       <link>https://en.wikipedia.org/wiki/Deepak_Birua</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q113547139</guid>
       <pubDate>Fri, 18 Dec 2026 12:32:54 +0000</pubDate>
-      <description>Indian politician, Jharkhand MLA (since 2009), multiple organ failure. (59) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Deepak_Birua"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Indian politician, Jharkhand MLA (since 2009), multiple organ failure. (58) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Deepak_Birua"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-18</category>
       <category>wiki_edit:2026-12-18T12:15:16Z</category>
@@ -2525,7 +2560,7 @@
       <link>https://en.wikipedia.org/wiki/Isolde_Barth</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1521718</guid>
       <pubDate>Wed, 16 Dec 2026 05:53:09 +0000</pubDate>
-      <description>German actress. (78) — died 2026-12-14&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Isolde_Barth"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Isolde_Barth"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.stern.de/lifestyle/leute/schauspielerin-isolde-barth-ist-ueberraschend-gestorben-38704586.html"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>German actress (In a Year of 13 Moons, Malina, Merci pour le chocolat). (78) — died 2026-12-14&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Isolde_Barth"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Isolde_Barth"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.stern.de/lifestyle/leute/schauspielerin-isolde-barth-ist-ueberraschend-gestorben-38704586.html"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-14</category>
