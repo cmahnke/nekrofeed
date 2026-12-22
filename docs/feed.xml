@@ -5,13 +5,147 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 15:48:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:25:07 +0000</lastBuildDate>
+    <item>
+      <title>Robert Bell</title>
+      <link>https://en.wikipedia.org/wiki/Robert_Bell_%28bassist%29</link>
+      <guid isPermaLink="false">slug:robert-bell|2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Scottish musician (The Blue Nile). (death announced on this date) (74) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Robert_Bell_%28bassist%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.heraldscotland.com/news/26841129.robert-bell-founding-member-blue-nile-dies/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>David Kaminsky</title>
+      <link>https://en.wikipedia.org/wiki/David_Kaminsky</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q47491374</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Israeli basketball player (Hapoel Jerusalem, Hapoel Tel Aviv, national team). (88) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/David_Kaminsky"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://sports.walla.co.il/item/3880396"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Alvin Plantinga</title>
+      <link>https://en.wikipedia.org/wiki/Alvin_Plantinga</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q355201</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>American philosopher (God and Other Minds, Warrant: The Current Debate, Warranted Christian Belief). (94) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alvin_Plantinga"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Alvin_Plantinga"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Ali Hussein Abdallah</title>
+      <link>https://en.wikipedia.org/wiki/Ali_Hussein_Abdallah</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q2836249</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Lebanese politician, minister of tourism (2003–2004). (death announced on this date) (75) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ali_Hussein_Abdallah"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://libnanews.com/liban-deces-de-lancien-ministre-ali-hussein-abdallah/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Alberto José Poletti</title>
+      <link>https://en.wikipedia.org/wiki/Alberto_Jos%C3%A9_Poletti</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q26924469</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Argentine footballer (Estudiantes de La Plata, Huracán, Olympiacos). (death announced on this date) (80) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Alberto_Jos%C3%A9_Poletti"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.eldia.com/deportes/murio-alberto-poletti-una-gloria-de-estudiantes-deportes_1797951743"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-22</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Sabra Field</title>
+      <link>https://en.wikipedia.org/wiki/Sabra_Field</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q108643685</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>American printmaker. (91) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Sabra_Field"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://vtdigger.org/2026/12/22/iconic-vermont-artist-sabra-field-dies-at-age-91/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-21</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Marco Lopez</title>
+      <link>https://en.wikipedia.org/wiki/Marco_Lopez_%28actor%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6757597</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>American actor (Emergency!, South Pacific, Chuka). (91) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Marco_Lopez_%28actor%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.tmz.com/2026/12/22/marco-lopez-dead/#continued"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-21</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Kim Il-ju</title>
+      <link>https://en.wikipedia.org/wiki/Kim_Il-ju</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q130539570</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>South Korean politician, member of the National Assembly (1997–2000). (93) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Kim_Il-ju"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.yna.co.kr/view/AKR20261222053600505"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-21</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Matthias Winner</title>
+      <link>https://de.wikipedia.org/wiki/Matthias_Winner</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1910405</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>deutscher Kunsthistoriker (95) — died 2026-12-20&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Matthias_Winner"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.khi.fi.it/it/aktuelles/lutto-matthias-winner.php"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-20</category>
+      <category>wiki_edit:2026-12-22T19:39:42Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Hans Bouwmeester</title>
+      <link>https://en.wikipedia.org/wiki/Hans_Bouwmeester</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q326099</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Dutch chess player, International Master (1954), International Correspondence Chess Grandmaster (1981). (97) — died 2026-12-19&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hans_Bouwmeester"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Hans_Bouwmeester"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://schaaksite.nl/2026/12/22/overlijden-hans-bouwmeester/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
+      <category>source:en</category>
+      <category>death_date:2026-12-19</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Gayle Kingery</title>
+      <link>https://en.wikipedia.org/wiki/Gayle_Kingery</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5528801</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>American politician, member of the Missouri House of Representatives (2003–2011). (87) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gayle_Kingery"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.cwrfcs.com/obituaries/gayle-kingery"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-18</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
+    <item>
+      <title>Fredric Gary Comeau</title>
+      <link>https://en.wikipedia.org/wiki/Fredric_Gary_Comeau</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q16637247</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:07 +0000</pubDate>
+      <description>Canadian poet and singer-songwriter. (56) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Fredric_Gary_Comeau"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://ici.radio-canada.ca/article/info/2308495/deces-fredric-gary-comeau"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-18</category>
+      <category>wiki_edit:2026-12-22T20:54:25Z</category>
+      <category>first_seen:2026-12-22T21:25:07Z</category>
+    </item>
     <item>
       <title>Miloslav Výborný</title>
       <link>https://en.wikipedia.org/wiki/Miloslav_V%C3%BDborn%C3%BD</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q12037503</guid>
       <pubDate>Tue, 22 Dec 2026 15:48:40 +0000</pubDate>
-      <description>Czech politician and lawyer, deputy (1993–2003), minister of defence (1996–1998), justice on the Constitutional Court (2003–2013), mayor of Heřmanův Městec (1998–2003). (74) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Miloslav_V%C3%BDborn%C3%BD"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://zpravy.aktualne.cz/domaci/zemrel-exministr-obrany-miloslav-vyborny-podilel-se-na-vzniku-ustavy/r~aaa29d2379d9dadcdb007a6c81149f42/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Czech politician and lawyer, deputy (1993–2003), minister of defence (1996–1998) and justice on the Constitutional Court (2003–2013). (74) — died 2026-12-22&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Miloslav_V%C3%BDborn%C3%BD"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://zpravy.aktualne.cz/domaci/zemrel-exministr-obrany-miloslav-vyborny-podilel-se-na-vzniku-ustavy/r~aaa29d2379d9dadcdb007a6c81149f42/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-22</category>
       <category>wiki_edit:2026-12-22T15:47:25Z</category>
@@ -63,11 +197,12 @@
     </item>
     <item>
       <title>Wojciech Truchan</title>
-      <link>https://de.wikipedia.org/wiki/Wojciech_Truchan</link>
+      <link>https://en.wikipedia.org/wiki/Wojciech_Truchan</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q9376932</guid>
       <pubDate>Tue, 22 Dec 2026 15:48:40 +0000</pubDate>
-      <description>polnischer Biathlet (78) — died 2026-12-15&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Wojciech_Truchan"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.biathlon.com.pl/post/nie-zyje-wojciech-truchan"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <description>Polish Olympic biathlete (1976). (78) — died 2026-12-15&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Wojciech_Truchan"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Wojciech_Truchan"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.olympedia.org/athletes/98389"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
+      <category>source:en</category>
       <category>death_date:2026-12-15</category>
       <category>wiki_edit:2026-12-22T07:59:14Z</category>
       <category>first_seen:2026-12-22T15:48:40Z</category>
@@ -144,7 +279,8 @@
       <link>https://en.wikipedia.org/wiki/Jack_Bicknell</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q118956</guid>
       <pubDate>Mon, 21 Dec 2026 22:58:46 +0000</pubDate>
-      <description>American football coach (Maine Black Bears, Boston College Eagles, Barcelona Dragons). (death announced on this date) (88) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jack_Bicknell"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.mensjournal.com/sports/legendary-boston-college-football-coach-jack-bicknell-death"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American football coach (Maine Black Bears, Boston College Eagles, Barcelona Dragons). (death announced on this date) (88) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Jack_Bicknell"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Jack_Bicknell"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.mensjournal.com/sports/legendary-boston-college-football-coach-jack-bicknell-death"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-21</category>
       <category>wiki_edit:2026-12-21T22:43:04Z</category>
