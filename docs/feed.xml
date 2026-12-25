@@ -5,13 +5,101 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 05:49:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:35:16 +0000</lastBuildDate>
+    <item>
+      <title>Pedro Chávez</title>
+      <link>https://en.wikipedia.org/wiki/Pedro_Ch%C3%A1vez</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q136541155</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>Cuban baseball player and manager. (90) — died 2026-12-25&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Pedro_Ch%C3%A1vez"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="http://www.cubadebate.cu/noticias/2026/12/25/fallece-el-legendario-pelotero-y-director-cubano-pedro-chavez-a-los-90-anos/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-25</category>
+      <category>wiki_edit:2026-12-25T13:22:57Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Marcello Agnoletto</title>
+      <link>https://en.wikipedia.org/wiki/Marcello_Agnoletto</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q868709</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>Italian footballer (Padova, LR Vicenza, national team). (94) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Marcello_Agnoletto"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.qdpnews.it/comuni/montebellunese/calcio-in-lutto-addio-a-marcello-agnoletto-fu-tra-i-primi-azzurri-trevigiani/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-24</category>
+      <category>wiki_edit:2026-12-25T13:22:57Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Gennady Pishchayev</title>
+      <link>https://en.wikipedia.org/wiki/Gennady_Pishchayev</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4364070</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>Russian opera singer, lyric tenor altino. (99) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Gennady_Pishchayev"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://iz.ru/2225907/2026-12-25/zasluzhennyi-artist-rsfsr-gennadii-pishchaev-umer-na-100-m-godu-zhizni"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-24</category>
+      <category>wiki_edit:2026-12-25T13:22:57Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Gennadi Pischtschajew</title>
+      <link>https://de.wikipedia.org/wiki/Gennadi_Michailowitsch_Pischtschajew</link>
+      <guid isPermaLink="false">slug:gennadi-pischtschajew|2026-12-24</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>sowjetischer Opernsänger (99) — died 2026-12-24&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Gennadi_Michailowitsch_Pischtschajew"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.dp.ru/a/2026/12/25/kamernij-pevec-gennadij-pishhaev"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-24</category>
+      <category>wiki_edit:2026-12-25T13:21:44Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Felix McBrearty</title>
+      <link>https://de.wikipedia.org/wiki/Felix_McBrearty</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5442269</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>nordirischer Dartspieler (63) — died 2026-12-24&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Felix_McBrearty"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.dailystar.co.uk/sport/darts/record-breaking-former-world-darts-38012214"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-24</category>
+      <category>wiki_edit:2026-12-25T13:21:44Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Clarence Munyai</title>
+      <link>https://en.wikipedia.org/wiki/Clarence_Munyai</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q26704974</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>South African sprinter. (28) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Clarence_Munyai"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.citizen.co.za/sport/national-sprint-record-holder-clarence-munyai-dies/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-24</category>
+      <category>wiki_edit:2026-12-25T13:22:57Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Jaap Sinninghe Damsté</title>
+      <link>https://de.wikipedia.org/wiki/Jaap_Sinninghe_Damst%C3%A9</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q15876790</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>niederländischer Geochemiker, Paläoklimatologe und Mikrobiologe (66) — died 2026-12-21&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Jaap_Sinninghe_Damst%C3%A9"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.nioz.nl/en/news-and-blogs/news/in-memoriam-jaap-sinninghe"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-21</category>
+      <category>wiki_edit:2026-12-25T13:21:44Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
+    <item>
+      <title>Magni Wentzel</title>
+      <link>https://de.wikipedia.org/wiki/Magni_Wentzel</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6731716</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <description>norwegische Jazz-Sängerin und -Gitarristin (81) — died 2026-12-19&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Magni_Wentzel"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://akasien.vareminnesider.no/memorial_page/memorial_page_personal_info.php?order_id=4592901&amp;amp;set_site_id=112&amp;amp;cat=home&amp;amp;sign=00ecd474209c3405201976a8ed68ac99"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-19</category>
+      <category>wiki_edit:2026-12-25T13:21:44Z</category>
+      <category>first_seen:2026-12-25T13:35:16Z</category>
+    </item>
     <item>
       <title>Norbert Putnam</title>
       <link>https://en.wikipedia.org/wiki/Norbert_Putnam</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7050359</guid>
       <pubDate>Fri, 25 Dec 2026 05:49:45 +0000</pubDate>
-      <description>American session bassist, co-founder of Quad Studios Nashville. (84) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Norbert_Putnam"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American session bassist, co-founder of Quad Studios Nashville. (death announced on this date) (84) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Norbert_Putnam"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-24</category>
       <category>wiki_edit:2026-12-25T04:26:17Z</category>
@@ -166,7 +254,8 @@
       <link>https://en.wikipedia.org/wiki/Anis_Lounifi</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q2850120</guid>
       <pubDate>Thu, 24 Dec 2026 17:13:32 +0000</pubDate>
-      <description>Tunisian Olympic judoka (2000, 2004). (48) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Anis_Lounifi"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.nessma.tv/en/sport/actu/former-world-champion-anis-lounifi-passes-away/612594"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Tunisian Olympic judoka (2000, 2004). (48) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Anis_Lounifi"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Anis_Lounifi"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.nessma.tv/en/sport/actu/former-world-champion-anis-lounifi-passes-away/612594"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-24</category>
       <category>wiki_edit:2026-12-24T16:55:17Z</category>
@@ -199,7 +288,8 @@
       <link>https://en.wikipedia.org/wiki/Johan_Heins</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q2471502</guid>
       <pubDate>Thu, 24 Dec 2026 17:13:32 +0000</pubDate>
-      <description>Dutch Olympic equestrian (1976). (79) — died 2026-12-23&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Johan_Heins"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.dvhn.nl/sport/drentse-springruiter-johan-heins-op-79-jarige-leeftijd-overleden/166726831.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Dutch Olympic equestrian (1976). (79) — died 2026-12-23&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Johan_Heins"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Johan_Heins"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.dvhn.nl/sport/drentse-springruiter-johan-heins-op-79-jarige-leeftijd-overleden/166726831.html"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-23</category>
       <category>wiki_edit:2026-12-24T16:55:17Z</category>
@@ -277,7 +367,7 @@
       <link>https://en.wikipedia.org/wiki/Yefim_Chulak</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q4517887</guid>
       <pubDate>Thu, 24 Dec 2026 17:13:32 +0000</pubDate>
-      <description>Russian basketball player, Olympic silver (1976) and bronze (1972) medallist. (78) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Yefim_Chulak"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://necropolis.life/he/p/yefim-chulak-1948/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Russian volleyball player, Olympic silver (1976) and bronze (1972) medallist. (78) — died 2026-12-18&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Yefim_Chulak"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://necropolis.life/he/p/yefim-chulak-1948/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-18</category>
       <category>wiki_edit:2026-12-24T16:55:17Z</category>
