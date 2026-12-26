@@ -5,7 +5,62 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 23:54:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:43:08 +0000</lastBuildDate>
+    <item>
+      <title>Ted Grossman</title>
+      <link>https://en.wikipedia.org/wiki/Ted_Grossman_%28stuntman%29</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q123302496</guid>
+      <pubDate>Sat, 26 Dec 2026 05:43:08 +0000</pubDate>
+      <description>American actor and stuntman (Jaws, Indiana Jones). (death announced on this date) (95) — died 2026-12-25&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Ted_Grossman_%28stuntman%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://people.com/ted-grossman-dies-at-95-jaws-actor-stunt-double-12415629"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-25</category>
+      <category>wiki_edit:2026-12-26T05:32:37Z</category>
+      <category>first_seen:2026-12-26T05:43:08Z</category>
+    </item>
+    <item>
+      <title>Hernando Perez</title>
+      <link>https://en.wikipedia.org/wiki/Hernando_Perez</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q114237701</guid>
+      <pubDate>Sat, 26 Dec 2026 05:43:08 +0000</pubDate>
+      <description>Filipino lawyer, secretary of justice (2001–2003), and academic administrator, president of the University of Batangas (since 2007). (87) — died 2026-12-25&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hernando_Perez"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://astig.ph/hernando-nani-perez-former-justice-secretary-dies-87-2026/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-25</category>
+      <category>wiki_edit:2026-12-26T05:32:37Z</category>
+      <category>first_seen:2026-12-26T05:43:08Z</category>
+    </item>
+    <item>
+      <title>Henley Gray</title>
+      <link>https://en.wikipedia.org/wiki/Henley_Gray</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5714629</guid>
+      <pubDate>Sat, 26 Dec 2026 05:43:08 +0000</pubDate>
+      <description>American racing driver (NASCAR Winston Cup Series). (death announced on this date) (93) — died 2026-12-25&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Henley_Gray"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://motorcyclesports.net/nascar-independents-remembered-as-henley-gray-dies-at-93/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-25</category>
+      <category>wiki_edit:2026-12-26T05:32:37Z</category>
+      <category>first_seen:2026-12-26T05:43:08Z</category>
+    </item>
+    <item>
+      <title>Mitch Dunitz</title>
+      <link>https://en.wikipedia.org/wiki/Mitch_Dunitz</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q142983514</guid>
+      <pubDate>Sat, 26 Dec 2026 05:43:08 +0000</pubDate>
+      <description>American bridge player. (70) — died 2026-12-23&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Mitch_Dunitz"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://bridgewinners.com/article/view/mitch-dunitz-19562026/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-23</category>
+      <category>wiki_edit:2026-12-26T05:32:37Z</category>
+      <category>first_seen:2026-12-26T05:43:08Z</category>
+    </item>
+    <item>
+      <title>Maury Youmans</title>
+      <link>https://en.wikipedia.org/wiki/Maury_Youmans</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6793990</guid>
+      <pubDate>Sat, 26 Dec 2026 05:43:08 +0000</pubDate>
+      <description>American football player (Chicago Bears, Dallas Cowboys). (90) — died 2026-12-20&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Maury_Youmans"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.tributearchive.com/obituaries/50798901/maurice-edward-youmans"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-20</category>
+      <category>wiki_edit:2026-12-26T05:32:37Z</category>
+      <category>first_seen:2026-12-26T05:43:08Z</category>
+    </item>
     <item>
       <title>Pedro Chávez</title>
       <link>https://de.wikipedia.org/wiki/Pedro_Ch%C3%A1vez</link>
@@ -44,7 +99,7 @@
       <link>https://en.wikipedia.org/wiki/Samuel_Goss</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q59656259</guid>
       <pubDate>Fri, 25 Dec 2026 23:54:05 +0000</pubDate>
-      <description>American Olympic boxer. (79) — died 2026-12-23&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Samuel_Goss"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.olympedia.org/athletes/8678"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American Olympic boxer (1968). (79) — died 2026-12-23&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Samuel_Goss"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.olympedia.org/athletes/8678"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-23</category>
       <category>wiki_edit:2026-12-25T23:42:59Z</category>
@@ -77,7 +132,7 @@
       <link>https://en.wikipedia.org/wiki/Robert_Lostutter</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q7346995</guid>
       <pubDate>Fri, 25 Dec 2026 23:54:05 +0000</pubDate>
-      <description>–87, American painter. (86) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Robert_Lostutter"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.wbez.org/obituary/2026/12/25/robert-lostutter-chicago-artist-blending-images-humans-birds-dies-86"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>American painter. (86) — died 2026-12-07&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Robert_Lostutter"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.wbez.org/obituary/2026/12/25/robert-lostutter-chicago-artist-blending-images-humans-birds-dies-86"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-07</category>
       <category>wiki_edit:2026-12-25T23:42:59Z</category>
