@@ -5,7 +5,18 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 23:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:33:13 +0000</lastBuildDate>
+    <item>
+      <title>Mariona Arolas</title>
+      <link>https://en.wikipedia.org/wiki/Mariona_Arolas</link>
+      <guid isPermaLink="false">slug:mariona-arolas|2026-12-26</guid>
+      <pubDate>Sun, 27 Dec 2026 05:33:13 +0000</pubDate>
+      <description>Catalan activist and footballer (AJ FC Barcelona Femení). (43) — died 2026-12-26&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Mariona_Arolas"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.sport.es/es/noticias/barca/muere-mariona-arolas-miembro-agrupacio-137847455"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-26</category>
+      <category>wiki_edit:2026-12-27T01:18:08Z</category>
+      <category>first_seen:2026-12-27T05:33:13Z</category>
+    </item>
     <item>
       <title>Lyukman Adams</title>
       <link>https://en.wikipedia.org/wiki/Lyukman_Adams</link>
@@ -88,7 +99,7 @@
       <link>https://en.wikipedia.org/wiki/Brian_Gilmour_%28ice_hockey%29</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q105320081</guid>
       <pubDate>Sat, 26 Dec 2026 23:37:08 +0000</pubDate>
-      <description>Canadian ice hockey player and coach. (82) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Brian_Gilmour_%28ice_hockey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://smithfuneralhome.ca/memorial/brian-o-gilmour-0"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Canadian ice hockey player (Verdun Maple Leafs, Boston University) and coach. (82) — died 2026-12-21&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Brian_Gilmour_%28ice_hockey%29"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://smithfuneralhome.ca/memorial/brian-o-gilmour-0"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-21</category>
       <category>wiki_edit:2026-12-26T22:36:41Z</category>
