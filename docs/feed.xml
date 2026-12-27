@@ -5,7 +5,84 @@
     <description>Notable deaths aggregated from German and English Wikipedia Nekrolog pages, deduplicated via Wikidata QID.</description>
     <language>de,en</language>
     <atom:link href="https://nekrofeed-2b0e74.pages.gwdg.de/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:45:22 +0000</lastBuildDate>
+    <item>
+      <title>Seppo Kulppi</title>
+      <link>https://en.wikipedia.org/wiki/Seppo_Kulppi</link>
+      <guid isPermaLink="false">slug:seppo-kulppi|2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>Seppo Kulppi, Finnish bandy player (national team). — died 2026-12-27&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Seppo_Kulppi"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://salibandy.fi/seppo-kulppi-in-memoriam/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-27</category>
+      <category>wiki_edit:2026-12-27T23:27:58Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>K. Jayakumar</title>
+      <link>https://en.wikipedia.org/wiki/K._Jayakumar</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6323425</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>Indian poet, lyricist and civil servant, cardiac arrest. (74) — died 2026-12-27&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/K._Jayakumar"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://www.onmanorama.com/news/kerala/2026/12/28/former-kerala-chief-secretary-k-jayakumar-passes-away.html"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-27</category>
+      <category>wiki_edit:2026-12-27T23:27:58Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>Karl Weichselbaumer</title>
+      <link>https://de.wikipedia.org/wiki/Karl_Weichselbaumer</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q1319628</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>österreichischer Politiker (93) — died 2026-12-25&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Karl_Weichselbaumer"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.meinbezirk.at/perg/c-lokales/ein-grosser-gestalter-mit-herz-fuer-den-kleinen-mann-verstorben_a9091440"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-25</category>
+      <category>wiki_edit:2026-12-27T21:22:59Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>Felicitas Baumeister</title>
+      <link>https://de.wikipedia.org/wiki/Felicitas_Baumeister</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q126016246</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>deutsche Nachlassverwalterin (93) — died 2026-12-23&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Felicitas_Baumeister"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://presseportal.schule/search/article-preview"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-23</category>
+      <category>wiki_edit:2026-12-27T21:22:59Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>Norbert Mecklenburg</title>
+      <link>https://de.wikipedia.org/wiki/Norbert_Mecklenburg</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q83423316</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>deutscher Germanist (83) — died 2026-12-21&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Norbert_Mecklenburg"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.msn.com/de-de/nachrichten/other/norbert-mecklenburg-er-versagte-sich-entschieden-dem-akademischen-betrieb/ar-AA2kq2ni?ocid=msedgntp&amp;amp;cvid=6b3155bb123f4fa380da9a6c7aafcfb6&amp;amp;cvpid=6b316f0d0ad1480a854334794cd3e3f9"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-21</category>
+      <category>wiki_edit:2026-12-27T21:22:59Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>Arndt von Haeseler</title>
+      <link>https://de.wikipedia.org/wiki/Arndt_von_Haeseler</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q692094</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>deutscher Bioinformatiker (67) — died 2026-12-18&lt;br/&gt;&lt;a href="https://de.wikipedia.org/wiki/Arndt_von_Haeseler"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.maxperutzlabs.ac.at/news/latest-news/l/the-max-perutz-labs-mourn-the-loss-of-prof-arndt-von-haeseler-100513"&gt;Obituary source&lt;/a&gt; [sources: de]</description>
+      <category>source:de</category>
+      <category>death_date:2026-12-18</category>
+      <category>wiki_edit:2026-12-27T21:22:59Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
+    <item>
+      <title>Hilde Lindemann</title>
+      <link>https://en.wikipedia.org/wiki/Hilde_Lindemann</link>
+      <guid isPermaLink="true">https://www.wikidata.org/wiki/Q5761523</guid>
+      <pubDate>Sun, 27 Dec 2026 23:45:22 +0000</pubDate>
+      <description>American academic and bioethicist. (death announced on this date) (79) — died 2026-12-14&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Hilde_Lindemann"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <category>source:en</category>
+      <category>death_date:2026-12-14</category>
+      <category>wiki_edit:2026-12-27T23:27:58Z</category>
+      <category>first_seen:2026-12-27T23:45:22Z</category>
+    </item>
     <item>
       <title>Nicolae Mătcaș</title>
       <link>https://en.wikipedia.org/wiki/Nicolae_M%C4%83tca%C8%99</link>
@@ -77,7 +154,7 @@
       <link>https://en.wikipedia.org/wiki/Tatiana_Tarasova</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q267861</guid>
       <pubDate>Sun, 27 Dec 2026 13:02:56 +0000</pubDate>
-      <description>Russian figure skating coach. (79) — died 2026-12-27&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Tatiana_Tarasova"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Tatjana_Anatoljewna_Tarassowa"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.starhit.ru/novosti/umerla-tatyana-tarasova-7340272/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
+      <description>Russian Hall of Fame figure skating coach. (79) — died 2026-12-27&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Tatiana_Tarasova"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://de.wikipedia.org/wiki/Tatjana_Anatoljewna_Tarassowa"&gt;Wikipedia (DE)&lt;/a&gt; · &lt;a href="https://www.starhit.ru/novosti/umerla-tatyana-tarasova-7340272/"&gt;Obituary source&lt;/a&gt; [sources: de, en]</description>
       <category>source:de</category>
       <category>source:en</category>
       <category>death_date:2026-12-27</category>
@@ -322,7 +399,7 @@
       <link>https://en.wikipedia.org/wiki/Nelson_Skalbania</link>
       <guid isPermaLink="true">https://www.wikidata.org/wiki/Q6381666</guid>
       <pubDate>Sat, 26 Dec 2026 18:48:31 +0000</pubDate>
-      <description>Canadian engineer and real estate investor. (88) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Nelson_Skalbania"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://vancouversun.com/news/obituary-vancouver-tycoon-dealmaker-nelson-skalbania-who-signed-teen-gretzky-dead-at-88/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
+      <description>Canadian engineer, real estate investor, and sports team owner (Edmonton Oilers, Calgary Flames, Montreal Alouettes). (88) — died 2026-12-24&lt;br/&gt;&lt;a href="https://en.wikipedia.org/wiki/Nelson_Skalbania"&gt;Wikipedia (EN)&lt;/a&gt; · &lt;a href="https://vancouversun.com/news/obituary-vancouver-tycoon-dealmaker-nelson-skalbania-who-signed-teen-gretzky-dead-at-88/"&gt;Obituary source&lt;/a&gt; [sources: en]</description>
       <category>source:en</category>
       <category>death_date:2026-12-24</category>
       <category>wiki_edit:2026-12-26T18:40:14Z</category>
